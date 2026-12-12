@@ -13,8 +13,8 @@
     "verify-borders": "node scripts/verify-borders.js --year=2026 --report=docs/border-verification.md && node scripts/verify-borders.js --check"
   },
   "devDependencies": {
-    "@turf/turf": "^7.4.0",
-    "oxlint": "1.90.0",
+    "@turf/turf": "^7.5.1",
+    "oxlint": "1.96.0",
     "shapefile": "^0.6.6"
   }
 }
