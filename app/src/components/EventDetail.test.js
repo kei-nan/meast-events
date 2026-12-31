@@ -42,12 +42,20 @@ function render(event, over = {}) {
 const buttons = (html) => elements(html, "button").map((b) => b.text);
 const about = (html) => textOf(html.slice(html.indexOf('id="event-detail-about-title"')));
 
+// A hand-picked event with an approximate location whose review is current and flags words. Chosen from the data, not
+// named: the monthly refresh changes leads, and a changed lead makes its review stale, with no highlights, until it is
+// reviewed again (the 2026-12-31 refresh did that to sykes-picot-agreement and failed here).
+const FLAGGED = [...RAW.keys()]
+  .map((id) => opened(id))
+  .find((e) => e.hand_picked === true && e.location_quality === "approximate" && e.framing_review?.highlights?.length);
+assert.ok(FLAGGED, "some hand-picked event with an approximate location has a current review that flags words");
+
 // Let the lazily loaded framing review arrive once; later renders show it at once.
 // Its module is imported first, then the view is rendered until the review is in
 // it: one settle() was enough here but not on a slower CI runner, where compiling
 // FramingReview.jsx and its imports outlasted it and the review tests failed.
 await import("./FramingReview.jsx");
-for (let i = 0; !/role="tablist"/.test(render(opened("sykes-picot-agreement")).html); i++) {
+for (let i = 0; !/role="tablist"/.test(render(FLAGGED).html); i++) {
   assert.ok(i < 200, "the lazily loaded framing review never arrived");
   await settle();
 }
@@ -112,11 +120,8 @@ test("EventDetail: without a map, Find on map stays, disabled, saying why", () =
 });
 
 test("EventDetail: a hand-picked event with an approximate location says so, and its framing review marks the flagged words", () => {
-  const event = opened("sykes-picot-agreement");
-  assert.equal(event.hand_picked, true);
-  assert.equal(event.location_quality, "approximate");
+  const event = FLAGGED;
   const review = event.framing_review;
-  assert.ok(review?.highlights.length, "the committed review flags words in this summary");
   const v = render(event);
   assert.match(about(v.html), /Approximate location: .* It is left out of drawn-area searches\./);
   // (no border shapes are loaded here, so the shading note says nothing is shaded)
