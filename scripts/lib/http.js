@@ -71,24 +71,27 @@ export function withMaxlag(url, seconds = MAXLAG_SECONDS) {
   return `${url}${url.includes("?") ? "&" : "?"}maxlag=${seconds}`;
 }
 
-// Wait before retrying a transient API error: its Retry-After header, else a maxlag error's `lag` (seconds), else
-// exponential backoff; never longer than MAX_RETRY_AFTER_MS.
+// Wait before retrying a transient API error: the server's hint (its Retry-After header, else a maxlag error's `lag` in
+// seconds) or exponential backoff, whichever is longer; never longer than MAX_RETRY_AFTER_MS. The hint is a minimum,
+// not the whole wait: Wikidata sends `Retry-After: 5` on every maxlag error, and retrying every 5 s gave up within
+// ~15 s of a lag spike (the 2026-12 refresh), while backoff rides out a few minutes of it.
 export function apiRetryDelayMs(err, attempt, { baseDelayMs, now = Date.now() }) {
   const header = retryAfterMs(err.retryAfter, now);
-  if (header != null) return header;
-  if (typeof err.lag === "number" && err.lag > 0) return Math.min(Math.ceil(err.lag * 1000), MAX_RETRY_AFTER_MS);
-  return Math.min(baseDelayMs * 2 ** attempt, MAX_RETRY_AFTER_MS);
+  const lag = typeof err.lag === "number" && err.lag > 0 ? Math.ceil(err.lag * 1000) : null;
+  const hint = header ?? lag ?? 0;
+  return Math.min(Math.max(hint, baseDelayMs * 2 ** attempt), MAX_RETRY_AFTER_MS);
 }
 
 // Fetch a MediaWiki Action API URL (Wikipedia or Wikidata api.php) and return its JSON body (mediaWikiJson). Sends
 // maxlag (MAXLAG_SECONDS). A transient API error (isTransientApiError; HTTP 200 with an error body, which politeFetch
-// cannot see) is retried up to `apiRetries` times, waiting apiRetryDelayMs; any other API error, and the last
+// cannot see) is retried up to `apiRetries` times, waiting apiRetryDelayMs (by default 5, 10, 20, 40 s, then 60 s:
+// about 5 minutes in all before giving up); any other API error, and the last
 // transient one, throws. HTTP-level retries (429/5xx/network) stay politeFetch's. allow404: a 404 returns null.
 export async function mediaWikiFetch(
   url,
   what,
   {
-    apiRetries = 3,
+    apiRetries = 8,
     baseDelayMs = 5000,
     allow404 = false,
     fetchImpl = globalThis.fetch,
