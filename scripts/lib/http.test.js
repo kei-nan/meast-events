@@ -152,6 +152,22 @@ test("mediaWikiFetch: a transient API error is retried, honouring Retry-After, t
   assert.deepEqual(s.waits, [5000, 7200, 400]); // Retry-After; lag; base * 2^2
 });
 
+test("mediaWikiFetch: a lag spike that keeps sending Retry-After: 5 is waited out with backoff (the 2026-12 refresh)", async () => {
+  const lagged = () => apiErr({ code: "maxlag", info: "Waiting for wdqs1016: 6.78 seconds lagged.", lag: 6.78 }, { "Retry-After": "5" });
+  const m = mockFetch([lagged(), lagged(), lagged(), lagged(), lagged(), lagged(), ok('{"entities":{}}')]);
+  const s = recordSleeps();
+  assert.deepEqual(await mediaWikiFetch("https://x.test/w/api.php", "wbgetentities", { fetchImpl: m.impl, sleepImpl: s.sleepImpl }), { entities: {} });
+  assert.equal(m.calls.length, 7);
+  // The defaults: the longer of Retry-After and 5 s * 2^attempt, capped at 60 s.
+  assert.deepEqual(s.waits, [5000, 10000, 20000, 40000, 60000, 60000]);
+  // Default budget: 8 retries, about 5 minutes of waiting, then the error is thrown.
+  const always = mockFetch([lagged()]);
+  const s2 = recordSleeps();
+  await assert.rejects(mediaWikiFetch("https://x.test/w/api.php", "wbgetentities", { fetchImpl: always.impl, sleepImpl: s2.sleepImpl }), /maxlag/);
+  assert.equal(always.calls.length, 9);
+  assert.equal(s2.waits.reduce((a, b) => a + b, 0), 315000);
+});
+
 test("mediaWikiFetch: waits are capped; the last transient error is thrown after apiRetries", async () => {
   const m = mockFetch([apiErr({ code: "ratelimited", info: "You've exceeded your rate limit." }, { "Retry-After": "3600" })]);
   const s = recordSleeps();
