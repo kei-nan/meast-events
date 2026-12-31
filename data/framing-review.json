@@ -2,7 +2,7 @@
   "about": "Framing review: two review types per Wikipedia summary, shown separately. Overall fairness is the reviewer's judgement of emphasis, balance and omissions; the wording check cites Wikipedia's own neutrality and wording guidelines. Shown next to the summary, never merged into it. Not a fact-check and not a verdict on the events.",
   "reviewer": "Claude (claude-opus-5-5), an AI model made by Anthropic. Not checked line by line by a person.",
   "reviewed_on": "2026-09-30",
-  "updated_on": "2026-11-14",
+  "updated_on": "2027-01-01",
   "rubric_version": 5,
   "method": "docs/framing-review.md",
   "guidelines": {
@@ -97,8 +97,8 @@
       "wording": []
     },
     "ottoman-entry-into-world-war-i": {
-      "text_sha1": "db2bbec65680",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "6fe0901a3d42",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -127,8 +127,8 @@
       "wording": []
     },
     "sykes-picot-agreement": {
-      "text_sha1": "81d8335830d6",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "38ecc9aed744",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Mostly gives both the Arab and British readings of the agreement, but includes an unattributed aside that \"for obvious reasons the Zionists took the same position\".",
         "phrases": [
@@ -196,8 +196,8 @@
       "wording": []
     },
     "iraqi-revolt-against-the-british": {
-      "text_sha1": "7c2f90bd884d",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "0cfd493342b1",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -214,8 +214,8 @@
       "wording": []
     },
     "turkish-war-of-independence": {
-      "text_sha1": "edba073a782d",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "ff2eeca822b3",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -261,14 +261,14 @@
       "wording": []
     },
     "1929-palestine-riots": {
-      "text_sha1": "7da89418626e",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "a82c654398ef",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "unification-of-saudi-arabia": {
-      "text_sha1": "f551d5482679",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "38a2320661e4",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -301,8 +301,8 @@
       "wording": []
     },
     "white-paper-of-1939": {
-      "text_sha1": "9a15cc048f6f",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "893ed75c8660",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -313,8 +313,8 @@
       "wording": []
     },
     "syria-lebanon-campaign": {
-      "text_sha1": "7a76d27622fd",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "f55aa7f991c3",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Defines the campaign as \"the liberation of Syria and Lebanon from German control\" in its own voice, although the rest of the summary describes Vichy French forces holding and defending the territories; the framing is the Allied one.",
         "phrases": [
@@ -330,20 +330,19 @@
       "wording": []
     },
     "united-nations-partition-plan-for-palestine": {
-      "text_sha1": "1c2b24f95dbb",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "f568a7b8fe6a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "States as fact that Ben-Gurion saw accepting the plan as \"a steppingstone to future territorial expansion\", and ends on the Palestinian exodus without mentioning the Arab states' military intervention. It also states as fact that Arabs \"owned 94% of the territory\": Jews owned about 6–7% of the land by 1947, and much of the rest was classed as state or public land, so 94% is the land not owned by Jews; how much of that was owned by Arabs depends on how state, communal and unregistered land is counted, and is disputed.",
+        "note": "Ends on the Palestinian exodus, describing the war only as a civil war that became \"a larger regional war\", without mentioning the Arab states' military intervention.",
         "phrases": [
-          "a steppingstone to future territorial expansion",
-          "owned 94% of the territory"
+          "eventually becoming a larger regional war"
         ]
       },
       "wording": []
     },
     "1948-palestine-war": {
-      "text_sha1": "c90c24271671",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "fb54a19160f0",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Names massacres and a \"campaign\" of violence only against the Arab population; violence against Jews appears only in \"both sides\", and the Arab rejection of the Partition Plan is not mentioned.",
         "phrases": [
@@ -395,8 +394,8 @@
       "wording": []
     },
     "jewish-exodus-from-the-muslim-world": {
-      "text_sha1": "758523c9d62a",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "b4d6e7d41499",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -407,8 +406,8 @@
       "wording": []
     },
     "1953-iranian-coup-d-tat": {
-      "text_sha1": "28d142ff7234",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "2b2fa880e009",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Settles the historians' debate about the role of Iranian domestic actors in Wikipedia's own voice: the CIA's statement \"confirmed\" one view, and the other is described as argued \"on the basis of incomplete evidence\".",
         "phrases": [
@@ -425,8 +424,8 @@
       ]
     },
     "suez-crisis": {
-      "text_sha1": "71e17175c076",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "b8048a0b78be",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -437,8 +436,8 @@
       "wording": []
     },
     "north-yemen-civil-war": {
-      "text_sha1": "1fbc8a31b4c7",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "b03061273b4d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -449,13 +448,12 @@
       "wording": []
     },
     "six-day-war": {
-      "text_sha1": "e95731f6929b",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "8b750b6dd7f7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "The rewritten lead tells the run-up mainly through Arab actions: it describes Pan-Arab nationalism as aiming \"to unite Arab nations around opposition to Israel\" and gives Nasser's statement that \"our basic objective will be to destroy Israel\" a paragraph of its own, and it drops the earlier descriptions of Egypt's troops in \"defensive lines\" and of Jordan's limited role, saying instead that Jordan \"joined the offensive\". Israel's surprise first strike and the territories it took are still stated.",
+        "note": "The rewritten lead tells the run-up mainly through Arab actions: it describes Pan-Arab nationalism as aiming \"to unite Arab nations around opposition to Israel\", and it drops the earlier descriptions of Egypt's troops in \"defensive lines\" and of Jordan's limited role, saying instead that Jordan \"joined the offensive\". Israel's surprise first strike and the territories it took are still stated.",
         "phrases": [
           "to unite Arab nations around opposition to Israel",
-          "our basic objective will be to destroy Israel",
           "Jordan joined the offensive"
         ]
       },
@@ -468,8 +466,8 @@
       "wording": []
     },
     "war-of-attrition": {
-      "text_sha1": "145a47f3b917",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "83f81baa1c00",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -486,14 +484,20 @@
       "wording": []
     },
     "black-september-in-jordan": {
-      "text_sha1": "92ecc81808b8",
-      "text_retrieved_at": "2026-09-26",
-      "fairness": null,
+      "text_sha1": "494c468f431a",
+      "text_retrieved_at": "2026-12-31",
+      "fairness": {
+        "note": "Uses the Israeli administrative name \"Judea and Samaria Area\" for the West Bank and says Israel \"had claimed\" it after the 1967 war, rather than that it occupied it. It also describes the fedayeen raids as attacks \"against the civilians of Israel\", although they were directed at Israeli soldiers as well.",
+        "phrases": [
+          "which had claimed the West Bank (Judea and Samaria Area)",
+          "border attacks against the civilians of Israel"
+        ]
+      },
       "wording": []
     },
     "yom-kippur-war": {
-      "text_sha1": "9e618d28ab2f",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "df86c433ee14",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -516,9 +520,14 @@
       "wording": []
     },
     "iranian-revolution": {
-      "text_sha1": "25d35820ddfb",
-      "text_retrieved_at": "2026-09-26",
-      "fairness": null,
+      "text_sha1": "589fa85b762d",
+      "text_retrieved_at": "2026-12-31",
+      "fairness": {
+        "note": "Ends on a 2016 BBC documentary, stating in its own voice that declassified US documents \"reveal\" that Carter, with France and the United Kingdom, \"played a significant role in the rise of Khomeini to power\". The documents show contacts between the Carter administration and Khomeini's camp; how much they contributed to his rise is disputed by historians.",
+        "phrases": [
+          "played a significant role in the rise of Khomeini to power"
+        ]
+      },
       "wording": []
     },
     "egypt-israel-peace-treaty": {
@@ -540,14 +549,14 @@
       "wording": []
     },
     "iran-iraq-war": {
-      "text_sha1": "b5c146e777df",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "0aeedecf5cf7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "1982-lebanon-war": {
-      "text_sha1": "f2c9400ba709",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "e05fd55f7508",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -581,8 +590,8 @@
       ]
     },
     "al-anfal-campaign": {
-      "text_sha1": "31d3391624b7",
-      "text_retrieved_at": "2026-10-01",
+      "text_sha1": "d5f3f44af7dd",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Weakens the genocide finding, which it attributes to \"many scholars and human rights groups\", with a 2007 Hague court ruling and a sweeping, unattributed statement that \"many Iraqi Arabs reject that there were any mass killings\". It does not mention that Iraq's High Tribunal convicted Ali Hassan al-Majid of genocide for the campaign in 2007.",
         "phrases": [
@@ -593,8 +602,8 @@
       "wording": []
     },
     "gulf-war": {
-      "text_sha1": "8f8a48a4cc3a",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "2c7615305354",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Presents one contested study (US bombing as the main cause of Gulf War syndrome) as settled; otherwise a coalition-perspective summary.",
         "phrases": [
@@ -634,13 +643,14 @@
       "wording": []
     },
     "second-intifada": {
-      "text_sha1": "1bd8609046bc",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "3041ee2dca13",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Calls Sharon's visit \"provocative\" and says Israeli security \"responded with extreme violence\" as fact; it does cover the roughly 138 suicide bombings, mainly against civilians.",
+        "note": "Calls Sharon's visit \"provocative\" as fact, and states as fact a disputed claim about Arafat's intent, that he \"believed that the violence could be used to political advantage\". It presents the Israeli security forces' gunfights, targeted killings, tank attacks and airstrikes as a response to Palestinian violence. It does cover the roughly 138 suicide bombings, mainly against civilians, and the killing of at least 47 Palestinian protesters in the first five days.",
         "phrases": [
           "provocative",
-          "responded with extreme violence"
+          "believed that the violence could be used to political advantage",
+          "Israeli security forces responded with gunfights"
         ]
       },
       "wording": []
@@ -693,8 +703,8 @@
       "wording": []
     },
     "execution-of-saddam-hussein": {
-      "text_sha1": "27fa3a7d585d",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "f2ef4f150268",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -711,8 +721,8 @@
       "wording": []
     },
     "battle-of-gaza-2007": {
-      "text_sha1": "ef0ab17dab72",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "c088c66e38fe",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -723,14 +733,14 @@
       "wording": []
     },
     "iranian-green-movement": {
-      "text_sha1": "0fe0bdeae76e",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "88eafb1ca695",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "arab-spring": {
-      "text_sha1": "dfa334ff5a1c",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "01750fbc29c9",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -782,20 +792,20 @@
       ]
     },
     "yemeni-civil-war-2014-present": {
-      "text_sha1": "14499a6ab168",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "757ca711b31a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "saudi-arabian-led-intervention-in-yemen": {
-      "text_sha1": "2dfdce095411",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "527f29f1d8ed",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "joint-comprehensive-plan-of-action": {
-      "text_sha1": "101ffb12fcec",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "c445306b01d3",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -872,28 +882,28 @@
       "wording": []
     },
     "2023-israel-hamas-war": {
-      "text_sha1": "2ccae2d01f5a",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "0bc3f7d09dfd",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Leans toward the genocide framing but attributes it (\"many scholarly sources ... have concluded\") and states the denial by Israel and its supporters; Hamas's crimes and sexual violence by both sides are included."
       },
       "wording": []
     },
     "fall-of-the-assad-regime": {
-      "text_sha1": "99d360154fa3",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "201cb53c343f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "2024-israel-hezbollah-conflict": {
-      "text_sha1": "f99bb151a7aa",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "0b8900f72950",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "twelve-day-war": {
-      "text_sha1": "c9101251726f",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "25a254a182f4",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -999,8 +1009,8 @@
       "wording": []
     },
     "battle-of-kara-killisse-1915": {
-      "text_sha1": "084638659b26",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "50e74c79ecda",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -1052,8 +1062,8 @@
       "wording": []
     },
     "siege-of-kut": {
-      "text_sha1": "cc0b5bfb0524",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "567fb2d7371e",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -1099,8 +1109,8 @@
       "wording": []
     },
     "battle-of-magdhaba": {
-      "text_sha1": "f8080236ed43",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "59a705baa72f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Told entirely from the British Empire forces' side."
       },
@@ -1234,8 +1244,8 @@
       "wording": []
     },
     "simele-massacre": {
-      "text_sha1": "21237905061d",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "7a278b2d0930",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -1419,8 +1429,8 @@
       "wording": []
     },
     "1966-attack-on-samu": {
-      "text_sha1": "aec8f26f84a5",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "02d305da5376",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -1684,8 +1694,8 @@
       "wording": []
     },
     "dujail-massacre": {
-      "text_sha1": "44720e74e257",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "ddbe6a2a5b7a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -1816,8 +1826,8 @@
       ]
     },
     "indian-airlines-flight-814": {
-      "text_sha1": "3c5a3769ea56",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "18e3822fc94c",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -1864,8 +1874,8 @@
       "wording": []
     },
     "operation-viking-hammer": {
-      "text_sha1": "d51122785f34",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "dffe334bdf47",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -1954,8 +1964,8 @@
       "wording": []
     },
     "second-battle-of-fallujah": {
-      "text_sha1": "f80cfd11348c",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "7654bd7ca91d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2002,8 +2012,8 @@
       "wording": []
     },
     "assassination-of-hrant-dink": {
-      "text_sha1": "81380729a0e9",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "e11af4c43637",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2076,8 +2086,8 @@
       "wording": []
     },
     "siege-of-daraa": {
-      "text_sha1": "dba31e45a6cc",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "06c4f6d02c69",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2112,8 +2122,8 @@
       ]
     },
     "siege-of-hama-2011": {
-      "text_sha1": "7b7698a33360",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "5bd7faa070cc",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2178,8 +2188,8 @@
       "wording": []
     },
     "2013-egyptian-coup-d-etat": {
-      "text_sha1": "830389a8b595",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "1ce5cd7f0e2d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -2207,8 +2217,8 @@
       ]
     },
     "ghouta-chemical-attack": {
-      "text_sha1": "fe2e74eddf2d",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "014c3620ccc5",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2219,20 +2229,20 @@
       "wording": []
     },
     "fall-of-mosul": {
-      "text_sha1": "54638e2e3a92",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "8d2bde064b99",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "camp-speicher-massacre": {
-      "text_sha1": "3d598605423b",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "29e149ad3307",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "2014-kidnapping-and-murders-of-israeli-teenagers": {
-      "text_sha1": "41d71abe2272",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "db93407c217d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2279,8 +2289,8 @@
       "wording": []
     },
     "houthi-insurgency": {
-      "text_sha1": "9d381b2bfb42",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "ec8390b9557e",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2464,21 +2474,26 @@
       "wording": []
     },
     "istanbul-nightclub-shooting": {
-      "text_sha1": "5d4088debf80",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "d208e63e9f7f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
           "guideline": "LABEL",
-          "phrase": "in which a terrorist shot and killed",
-          "note": "Uses \"terrorist\" for the gunman in Wikipedia's own voice, without saying who uses the label."
+          "phrase": "a terrorist mass shooting",
+          "note": "Uses \"terrorist\" for the shooting in Wikipedia's own voice, without saying who uses the label."
         }
       ]
     },
     "2017-jerusalem-truck-attack": {
-      "text_sha1": "2c10329bfc3a",
-      "text_retrieved_at": "2026-09-26",
-      "fairness": null,
+      "text_sha1": "d5b6b19072a6",
+      "text_retrieved_at": "2026-12-31",
+      "fairness": {
+        "note": "Places the attack in \"Jerusalem's East Talpiot neighborhood\" without saying that East Talpiot and the Armon Hanatziv Promenade lie in East Jerusalem, beyond the 1967 line.",
+        "phrases": [
+          "Jerusalem's East Talpiot neighborhood"
+        ]
+      },
       "wording": []
     },
     "palm-sunday-church-bombings": {
@@ -2529,8 +2544,8 @@
       "wording": []
     },
     "2017-sinai-mosque-attack": {
-      "text_sha1": "919dece8f2ca",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "19e3792168a7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -2553,8 +2568,8 @@
       ]
     },
     "battle-of-baghuz-fawqani": {
-      "text_sha1": "0d641c3a9f92",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "a53aeba79999",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2627,27 +2642,27 @@
       "wording": []
     },
     "october-7-attacks": {
-      "text_sha1": "d3f97a298952",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "c53786862df2",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Hedges claims about the attack itself: the sexual-violence reports are hedged (\"numerous sources have reported\"), and even the day's place as the deadliest in Israel's history is given as a label used \"by many figures and media outlets in the West\". \"Illegal Israeli settlements\" appears in a paraphrase of Hamas's reasons, not a quotation, so it is unclear whether \"illegal\" is Hamas's word or Wikipedia's. Hamas's stated reasons are given at length and attributed, but the aim some analysts give, that the attack was meant to set off a wider regional conflict, is not mentioned. It also notes that 44 governments called the attack terrorism.",
+        "note": "Hedges claims about the attack itself: the sexual violence is reported only as what \"Israeli police said\", and even the day's place as the deadliest in Israel's history is given as a label used \"by many figures and media outlets in the West\". \"Illegal Israeli settlements\" appears in a paraphrase of Hamas's reasons, not a quotation, so it is unclear whether \"illegal\" is Hamas's word or Wikipedia's. Hamas's stated reasons are given at length and attributed, but the aim some analysts give, that the attack was meant to set off a wider regional conflict, is not mentioned. It also notes that 44 governments called the attack terrorism.",
         "phrases": [
           "illegal Israeli settlements",
           "The day was labelled the bloodiest in Israel's history",
-          "Numerous sources have reported dozens of cases of rape and sexual assault"
+          "Israeli police said there were \"dozens\" of reported cases of rape and sexual assault"
         ]
       },
       "wording": []
     },
     "zikim-attack": {
-      "text_sha1": "e7f904ffb01f",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "811a5575ff01",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "nova-music-festival-massacre": {
-      "text_sha1": "9d8365d6a28a",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "fb5e6e62117b",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -2664,14 +2679,14 @@
       "wording": []
     },
     "be-eri-massacre": {
-      "text_sha1": "558f0f63e094",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "2f3617f6ae5f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "netiv-haasara-massacre": {
-      "text_sha1": "bff7c0e67a95",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "41ff106ed763",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2738,13 +2753,13 @@
       "wording": []
     },
     "2024-kerman-bombings": {
-      "text_sha1": "74763401e3eb",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "53ac618fed33",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
           "guideline": "LABEL",
-          "phrase": "a Sunni extremist group",
+          "phrase": "a Salafi extremist group",
           "note": "Uses \"extremist\" for the Islamic State in Wikipedia's own voice, without saying who uses the label."
         }
       ]
@@ -2783,10 +2798,10 @@
       ]
     },
     "flour-massacre": {
-      "text_sha1": "66812b47fcce",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "27d9c4fdde45",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Gives the Israeli, survivor and CNN accounts, but closes on one correspondent's claim of \"a broader pattern\"."
+        "note": "Gives Israel's account (warning shots, with most deaths in an ensuing stampede) and a CNN investigation that casts doubt on it, but no longer gives the survivors' own account of the shooting. It closes on one correspondent's claim of \"a broader pattern\"."
       },
       "wording": []
     },
@@ -2846,8 +2861,8 @@
       ]
     },
     "majdal-shams-attack": {
-      "text_sha1": "acfd8eb20436",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "3de26190349e",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2911,8 +2926,8 @@
       "wording": []
     },
     "2026-minab-school-attack": {
-      "text_sha1": "1e1cf99163f7",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "49844859f561",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [],
       "disclosure": "This summary mentions Anthropic's Claude as part of a US military targeting system. This review was also produced by Claude, so the reviewer has a connection to the subject of this entry."
@@ -2924,8 +2939,8 @@
       "wording": []
     },
     "battle-of-riyadh": {
-      "text_sha1": "f5f87f52b7fa",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "933b568ce44a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -2974,8 +2989,8 @@
       "wording": []
     },
     "world-war-i": {
-      "text_sha1": "fa368156f9db",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "e33a687ce2d8",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3029,8 +3044,8 @@
       "wording": []
     },
     "armistice-of-erzincan": {
-      "text_sha1": "3e967fb59111",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "2ca52ed3c3f5",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3047,8 +3062,8 @@
       "wording": []
     },
     "franco-turkish-war": {
-      "text_sha1": "d6189221eb5d",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "a320525dcaa7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3059,8 +3074,8 @@
       "wording": []
     },
     "greco-turkish-war-1919-1922": {
-      "text_sha1": "60d0e4ede959",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "7d5edeed939b",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3127,8 +3142,8 @@
       "wording": []
     },
     "unilateral-declaration-of-egyptian-independence": {
-      "text_sha1": "b80fa7f83439",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "88b4e4675b06",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3163,8 +3178,8 @@
       "wording": []
     },
     "treaty-of-jeddah-1927": {
-      "text_sha1": "aa8c5b987e33",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "45c7c22fef6f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3175,8 +3190,8 @@
       "wording": []
     },
     "saudi-yemeni-war-1934": {
-      "text_sha1": "189581a51251",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "2c8f09af9bc7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3193,8 +3208,8 @@
       "wording": []
     },
     "dersim-massacre": {
-      "text_sha1": "51acd0cd9fe1",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "d3e4cf011947",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3205,14 +3220,14 @@
       "wording": []
     },
     "world-war-ii": {
-      "text_sha1": "4431eb47fd52",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "a8067c5b362a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "battle-for-jerusalem": {
-      "text_sha1": "afa6005a6958",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "cce55ffae152",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3254,8 +3269,8 @@
       "wording": []
     },
     "1948-arab-israeli-war": {
-      "text_sha1": "820e0c43a294",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "096a7f7f0279",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3371,14 +3386,14 @@
       "wording": []
     },
     "aden-emergency": {
-      "text_sha1": "757454136658",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "2d1aa56f0c95",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "palestinian-insurgency-in-south-lebanon": {
-      "text_sha1": "65ce8a1228e3",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "1311126f10c2",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Presents the PLO's stated goal in positive terms and never mentions its attacks on Israeli civilians during the insurgency. It also states in its own voice that the PLO \"established a dictatorship and oppressed the local population\", causing the flight of over 300,000 Shia, without saying who holds that view.",
         "phrases": [
@@ -3448,8 +3463,8 @@
       "wording": []
     },
     "iran-saudi-arabia-proxy-war": {
-      "text_sha1": "5971383218dc",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "0928cea7b814",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "The last sentence was changed from Iran and Saudi Arabia exchanging strikes to only \"Iran attacked Saudi Arabia with direct strikes\"; the summary of the 2026 Iran war says Saudi Arabia also attacked Iran.",
         "phrases": [
@@ -3477,12 +3492,12 @@
       "wording": []
     },
     "1980-turkish-coup-d-etat": {
-      "text_sha1": "7fe8d771aab7",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "5fab574dd8c2",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Uses ironic wording as fact: the coup was \"welcomed by some for restoring order by quickly executing 50 people and arresting 500,000\".",
+        "note": "Uses ironic wording as fact: the coup was \"welcomed by some for restoring order, by quickly executing 50 people and arresting 500,000\".",
         "phrases": [
-          "welcomed by some for restoring order by quickly executing 50 people and arresting 500,000"
+          "welcomed by some for restoring order, by quickly executing 50 people and arresting 500,000"
         ]
       },
       "wording": []
@@ -3511,8 +3526,8 @@
       "wording": []
     },
     "1981-iranian-prime-minister-s-office-bombing": {
-      "text_sha1": "45e251320755",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "6f2bbcfc602b",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3613,8 +3628,8 @@
       "wording": []
     },
     "1989-iranian-constitutional-referendum": {
-      "text_sha1": "5717e0665e6e",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "a0934788664e",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3682,8 +3697,8 @@
       "wording": []
     },
     "1998-bombing-of-iraq": {
-      "text_sha1": "adcd393ecbf8",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "f36d51ab6332",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3706,8 +3721,8 @@
       ]
     },
     "iraqi-conflict": {
-      "text_sha1": "036db0fd651f",
-      "text_retrieved_at": "2026-10-01",
+      "text_sha1": "8ab32806a712",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3802,8 +3817,8 @@
       ]
     },
     "turkish-involvement-in-the-syrian-civil-war": {
-      "text_sha1": "51e290b368a8",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "7b469dcd16bd",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Describes the 2016 intervention as mainly targeting ISIL and Turkey's support for the opposition, but does not mention Kurdish-led forces (the YPG and SDF), against which the 2016–20 and 2022 interventions were also, and later mainly, directed, or Turkey's stated reason for fighting them.",
         "phrases": [
@@ -3878,8 +3893,8 @@
       "wording": []
     },
     "war-in-iraq-2013-2017": {
-      "text_sha1": "55c3e3314224",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "7b8b4d4d8dd8",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3896,8 +3911,8 @@
       "wording": []
     },
     "yazidi-genocide": {
-      "text_sha1": "d7113b57430f",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "8c304e76d220",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -3920,8 +3935,8 @@
       ]
     },
     "houthi-takeover-of-yemen": {
-      "text_sha1": "1c897d748347",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "387f6d89ee1b",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "After listing both names, calls the takeover \"a popular revolution\" as fact rather than a coup.",
         "phrases": [
@@ -3937,8 +3952,8 @@
       ]
     },
     "operation-inherent-resolve": {
-      "text_sha1": "871209c4076e",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "6cfe4e5244aa",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -3967,8 +3982,8 @@
       "wording": []
     },
     "2016-turkish-coup-d-etat-attempt": {
-      "text_sha1": "21901fa175b5",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "9560ea33809a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Gives extended space to the theory that the coup was staged (a \"Reichstag Fire\", its \"overall absurdity\") and uses \"Erdogan regime\" as fact. The government's case appears mainly as Erdoğan's allegation.",
         "phrases": [
@@ -4002,8 +4017,8 @@
       "wording": []
     },
     "2017-turkish-constitutional-referendum": {
-      "text_sha1": "6d0c8560ebed",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "3d30a84061b9",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4080,8 +4095,8 @@
       "wording": []
     },
     "black-sea-grain-initiative": {
-      "text_sha1": "87efea2ae240",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "c0497c8da396",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [],
       "data_note": "A Russia-Ukraine grain agreement, tagged Turkey because it was signed in Istanbul."
@@ -4093,8 +4108,8 @@
       "wording": []
     },
     "israeli-blockade-of-the-gaza-strip-2023-present": {
-      "text_sha1": "76a01de62dc1",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "7e20bd5e6399",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Treats \"the Gaza genocide\" as an established fact. That finding is supported by a UN commission and genocide scholars but rejected by Israel, the US and others, and the International Court of Justice has not ruled. Israel's stated reasons appear only as something criticised.",
         "phrases": [
@@ -4122,8 +4137,8 @@
       "wording": []
     },
     "gaza-strip-famine": {
-      "text_sha1": "6be5bb6f6103",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "5e0631dccd14",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Opens with the famine as \"a result of an Israeli blockade\"; other causes (looting, breakdown of order) come later as secondary.",
         "phrases": [
@@ -4144,8 +4159,8 @@
       "wording": []
     },
     "gaza-genocide": {
-      "text_sha1": "75f50907e898",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "943f309d973f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "The opening sentence defines it as \"the ongoing, intentional, and systematic destruction of the Palestinian people ... carried out by Israel\". The finding is supported by a UN commission and genocide scholars, but Israel, the US and some scholars reject it and the International Court of Justice has not ruled. Israel's position gets one sentence near the end.",
         "phrases": [
@@ -4191,11 +4206,9 @@
       ]
     },
     "sexual-and-gender-based-violence-in-the-october-7-attacks": {
-      "text_sha1": "48451b4ea482",
-      "text_retrieved_at": "2026-11-01",
-      "fairness": {
-        "note": "Hedged throughout and ordered toward doubt, though it includes the UN findings of \"clear and convincing information\" and \"a pattern indicative of sexual violence\", the EU sanctions and the UN blacklisting of Hamas."
-      },
+      "text_sha1": "5727a3435172",
+      "text_retrieved_at": "2026-12-31",
+      "fairness": null,
       "wording": []
     },
     "red-sea-crisis": {
@@ -4270,8 +4283,8 @@
       "wording": []
     },
     "2025-massacres-of-syrian-alawites": {
-      "text_sha1": "e464a91be43a",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "5c3ff30f4a29",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4343,20 +4356,21 @@
       "wording": []
     },
     "2025-2026-iranian-protests": {
-      "text_sha1": "39eeb5980660",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "c84bcc973526",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "2025-2026-iran-massacres": {
-      "text_sha1": "9535ed8b80b9",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "711307fe3c0e",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Gives the highest estimate the most weight: Iran International's figure of over 36,500 deaths appears three times, and the opening range of \"most death toll estimates\" starts at 5,000, above the government's own figure of 3,117 given later. The government's figures and its account (\"terrorists\", blame on the US and Israel) are included and attributed. It also states as fact that the government imported foreign militias and acted on Khamenei's orders.",
+        "note": "Gives the highest estimate the most weight: Iran International's figure of over 36,500 deaths appears three times, and the opening range of \"most death toll estimates\" starts at 5,000, above the government's own figure of 3,117 given later. The government's figures and its account (\"terrorists\", blame on the US and Israel) are included and attributed. It also states as fact that the government imported foreign militias and acted on Khamenei's orders, and, in its own voice, that American and Israeli support for the protesters \"was later partially confirmed\" by Trump's statement that he sent weapons to armed groups in Iran.",
         "phrases": [
           "According to documents, Iran International reported that more than 36,500 Iranians were killed",
           "importing foreign militias",
-          "The crackdown was initiated in pursuit of orders from Supreme Leader Ali Khamenei"
+          "The crackdown was initiated in pursuit of orders from Supreme Leader Ali Khamenei",
+          "American and Israeli support for the protesters was later partially confirmed"
         ]
       },
       "wording": [
@@ -4368,8 +4382,8 @@
       ]
     },
     "2026-iran-war": {
-      "text_sha1": "76207c023b7e",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "199a55ea12f0",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4380,8 +4394,8 @@
       "wording": []
     },
     "mecca-joint-defence-agreement": {
-      "text_sha1": "87599d79b8b2",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "cadd53452ee7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4404,8 +4418,8 @@
       "wording": []
     },
     "1929-hebron-massacre": {
-      "text_sha1": "703027c3c651",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "21f77fec8c6d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4416,8 +4430,8 @@
       "wording": []
     },
     "tehran-conference": {
-      "text_sha1": "05ab0e0b4d21",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "3de79f9b0004",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4428,8 +4442,8 @@
       "wording": []
     },
     "gaza-israel-conflict": {
-      "text_sha1": "6d21378c5bad",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "f84d00585a24",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "States in its own voice that the blockade turned Gaza into an \"open-air prison\" and that 1% of Gaza's population was \"killed, tortured, or imprisoned\" during the first occupation; Palestinian rocket fire appears only as Israel's justification for the blockade. The genocide finding and the October 7 attack are attributed and reported.",
         "phrases": [
@@ -4498,8 +4512,8 @@
       "wording": []
     },
     "1991-iraqi-missile-attacks-against-israel": {
-      "text_sha1": "125737ada30d",
-      "text_retrieved_at": "2026-10-10",
+      "text_sha1": "417a708ca919",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4623,8 +4637,8 @@
       "wording": []
     },
     "2015-2016-lebanese-protests": {
-      "text_sha1": "a4f1b1f4a0a7",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "e0da25485130",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4801,8 +4815,8 @@
       "wording": []
     },
     "2025-united-states-strikes-on-iranian-nuclear-sites": {
-      "text_sha1": "ed226bcce0af",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "fe0c7bdae275",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -4825,8 +4839,8 @@
       "wording": []
     },
     "2026-onikisubat-school-shooting": {
-      "text_sha1": "6d2348fb84dc",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "a25a42ac5d78",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -4938,8 +4952,8 @@
       "wording": []
     },
     "1992-israeli-legislative-election": {
-      "text_sha1": "1334390afd61",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "0a4c56818015",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5074,8 +5088,8 @@
       "wording": []
     },
     "russian-intervention-in-the-syrian-civil-war": {
-      "text_sha1": "6d73414877ba",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "e738b8503022",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5110,8 +5124,8 @@
       "wording": []
     },
     "iranian-protests-against-compulsory-hijab": {
-      "text_sha1": "5eaaa988224d",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "1b1ad88abc4d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5146,8 +5160,8 @@
       "wording": []
     },
     "17-october-revolution": {
-      "text_sha1": "0c0cee12cc76",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "7e06523787fe",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5182,16 +5196,10 @@
       "wording": []
     },
     "2022-abu-dhabi-attack": {
-      "text_sha1": "223848124766",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "775914fe3e37",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
-      "wording": [
-        {
-          "guideline": "LABEL",
-          "phrase": "conducted a terrorist attack",
-          "note": "Uses \"terrorist\" for the Houthi attack, in the defining sentence, in Wikipedia's own voice, without saying who uses the label."
-        }
-      ]
+      "wording": []
     },
     "2023-israel-palestine-tensions": {
       "text_sha1": "ab6f14dc180c",
@@ -5206,10 +5214,10 @@
       "wording": []
     },
     "middle-eastern-crisis-2023-present": {
-      "text_sha1": "9a0c0366a28c",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "4e17277002e7",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Names \"the genocide in Gaza\" as one of the triggers of the crisis, treating the genocide finding as established fact; it is supported by a UN commission and genocide scholars but rejected by Israel, the US and others, and the International Court of Justice has not ruled.",
+        "note": "Lists \"the genocide in Gaza\" among Israel's responses to the October 7 attacks, treating the genocide finding as established fact; it is supported by a UN commission and genocide scholars but rejected by Israel, the US and others, and the International Court of Justice has not ruled.",
         "phrases": [
           "the genocide in Gaza"
         ]
@@ -5217,8 +5225,8 @@
       "wording": []
     },
     "2023-egyptian-presidential-election": {
-      "text_sha1": "46626722f1dd",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "d62749108342",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5265,8 +5273,8 @@
       "wording": []
     },
     "2026-lebanon-war": {
-      "text_sha1": "3acb99cbeeac",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "a4d9cb106f9c",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5361,8 +5369,8 @@
       "wording": []
     },
     "kurdistan-workers-party-insurgency": {
-      "text_sha1": "083f2891abd2",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "54081148c6a9",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Details Turkey's abuses through European Court of Human Rights rulings, while the PKK's attacks on civilians appear only as condemnation \"mainly by Turkish allies\". It does not mention that the PKK is designated a terrorist organisation by the US and the European Union as well as Turkey.",
         "phrases": [
@@ -5384,8 +5392,8 @@
       "wording": []
     },
     "iran-air-flight-655": {
-      "text_sha1": "172dd9888b28",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "8250160f06d2",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -5479,8 +5487,8 @@
       "wording": []
     },
     "port-said-stadium-riot": {
-      "text_sha1": "2d636e9423fe",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "2d68ef7f4a80",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5497,8 +5505,8 @@
       "wording": []
     },
     "2014-syrian-presidential-election": {
-      "text_sha1": "3fd0bb15f946",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "b57b33944cf3",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5545,8 +5553,8 @@
       "wording": []
     },
     "2017-shayrat-missile-strike": {
-      "text_sha1": "5bcbcadd6890",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "a5d7ed25f630",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5563,8 +5571,8 @@
       "wording": []
     },
     "douma-chemical-attack": {
-      "text_sha1": "9315eb069d99",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "2942255054bb",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5617,8 +5625,8 @@
       "wording": []
     },
     "january-2021-baghdad-bombings": {
-      "text_sha1": "1cf8bf72b88f",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "42fff1e3b343",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -5682,8 +5690,8 @@
       "wording": []
     },
     "southern-syria-offensive-2024": {
-      "text_sha1": "11c19cac582b",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "bf6f27abeee8",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5717,8 +5725,8 @@
       "wording": []
     },
     "2026-yemen-offensives": {
-      "text_sha1": "c7de4b2c5bcb",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "3343705ea424",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5771,8 +5779,8 @@
       "wording": []
     },
     "istanbul-pogrom": {
-      "text_sha1": "3821e4022962",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "af83cad2e4ac",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -5853,8 +5861,8 @@
       "wording": []
     },
     "2001-iranian-presidential-election": {
-      "text_sha1": "e125d8f13399",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "0be8776bdd79",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5865,8 +5873,8 @@
       "wording": []
     },
     "2003-istanbul-bombings": {
-      "text_sha1": "17c6d573c7cd",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "2f8bf56abb5e",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5877,8 +5885,8 @@
       "wording": []
     },
     "2006-gaza-israel-conflict": {
-      "text_sha1": "8a2a985733fb",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "ee7919d56d20",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5889,14 +5897,14 @@
       "wording": []
     },
     "george-w-bush-shoe-throwing-incident": {
-      "text_sha1": "22e71eb35ce9",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "9c778d9e13fc",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
     "2009-iranian-presidential-election-protests": {
-      "text_sha1": "b6794c4ec933",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "6c3d6f3f95ff",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -5913,8 +5921,8 @@
       "wording": []
     },
     "syrian-civil-war-spillover-in-lebanon": {
-      "text_sha1": "57dde89d295c",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "e99edd94609d",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -5954,8 +5962,8 @@
       ]
     },
     "united-states-intervention-in-syria": {
-      "text_sha1": "e97c957c9434",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "dc45f479b02a",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": [
         {
@@ -6008,8 +6016,8 @@
       "wording": []
     },
     "april-2018-missile-strikes-against-syria": {
-      "text_sha1": "557a803db5b7",
-      "text_retrieved_at": "2026-10-06",
+      "text_sha1": "838cd65a702f",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -6155,8 +6163,8 @@
       "wording": []
     },
     "2026-israeli-legislative-election": {
-      "text_sha1": "9a7f2a31374f",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "abbe6eb6f984",
+      "text_retrieved_at": "2026-12-31",
       "fairness": null,
       "wording": []
     },
@@ -6167,21 +6175,21 @@
       "wording": []
     },
     "ein-hashlosha-massacre": {
-      "text_sha1": "d3f97a298952",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "c53786862df2",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
-        "note": "Hedges claims about the attack itself: the sexual-violence reports are hedged (\"numerous sources have reported\"), and even the day's place as the deadliest in Israel's history is given as a label used \"by many figures and media outlets in the West\". \"Illegal Israeli settlements\" appears in a paraphrase of Hamas's reasons, not a quotation, so it is unclear whether \"illegal\" is Hamas's word or Wikipedia's. Hamas's stated reasons are given at length and attributed, but the aim some analysts give, that the attack was meant to set off a wider regional conflict, is not mentioned. It also notes that 44 governments called the attack terrorism.",
+        "note": "Hedges claims about the attack itself: the sexual violence is reported only as what \"Israeli police said\", and even the day's place as the deadliest in Israel's history is given as a label used \"by many figures and media outlets in the West\". \"Illegal Israeli settlements\" appears in a paraphrase of Hamas's reasons, not a quotation, so it is unclear whether \"illegal\" is Hamas's word or Wikipedia's. Hamas's stated reasons are given at length and attributed, but the aim some analysts give, that the attack was meant to set off a wider regional conflict, is not mentioned. It also notes that 44 governments called the attack terrorism.",
         "phrases": [
           "illegal Israeli settlements",
           "The day was labelled the bloodiest in Israel's history",
-          "Numerous sources have reported dozens of cases of rape and sexual assault"
+          "Israeli police said there were \"dozens\" of reported cases of rape and sexual assault"
         ]
       },
       "wording": []
     },
     "israeli-invasion-of-the-gaza-strip": {
-      "text_sha1": "2ccae2d01f5a",
-      "text_retrieved_at": "2026-11-01",
+      "text_sha1": "0bc3f7d09dfd",
+      "text_retrieved_at": "2026-12-31",
       "fairness": {
         "note": "Leans toward the genocide framing but attributes it (\"many scholarly sources ... have concluded\") and states the denial by Israel and its supporters; Hamas's crimes and sexual violence by both sides are included."
       },
