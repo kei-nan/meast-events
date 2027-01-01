@@ -283,18 +283,22 @@ runs belong to a commit and the app that created them
 ([checks guide](https://docs.github.com/en/rest/guides/using-the-rest-api-to-interact-with-checks)),
 and required status checks are matched by job name (and, if set, by source app:
 [About protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)),
-so the dispatched run's checks should satisfy the ruleset. This was read from the docs, not
-yet seen on a real refresh PR: on the next one, check that the merge box lists the required
-checks as passed. Notes:
+so the dispatched run's checks were expected to satisfy the ruleset. **On the first real
+refresh PR (#229, 2026-12-31) they did not:** the dispatched run passed on the PR's head
+commit, with both required jobs, but the merge box stayed "blocked" and listed only the
+Cloudflare build. Approving the waiting `pull_request` run (**Approve workflows to run**, or
+`gh api -X POST repos/<owner>/<repo>/actions/runs/<id>/approve`) and letting it pass
+unblocked the merge. Until the token below replaces `GITHUB_TOKEN`, approve that run on every
+refresh PR. Notes:
 
 - `workflow_dispatch` only works once `ci.yml` with that trigger is on `main` (it is, from
   this change on). If the dispatch fails, the job logs a warning and the PR stays open; start
   CI by hand: **Actions → CI → Run workflow** on the PR's branch, or approve the waiting
   `pull_request` runs.
-- The approval-required `pull_request` runs may also appear on the PR. Approving them is
-  harmless (the same checks run twice); leaving them is fine too.
-- If the dispatched checks turn out not to count (say, a ruleset that pins a source app the
-  runs do not come from), the alternative is a token that is not `GITHUB_TOKEN`: a GitHub App
+- The approval-required `pull_request` runs appear on the PR. Approving them runs the same
+  checks again; as seen on #229, it is also what lets the PR merge.
+- Since the dispatched checks do not count (why is not known: the ruleset requires them from
+  GitHub Actions, app 15368, and that is the app that created them), the alternative is a token that is not `GITHUB_TOKEN`: a GitHub App
   installation token (an App the owner creates with Contents and Pull requests write on this
   repository, its ID and private key stored as Actions secrets, the token minted in `open-pr`
   with `actions/create-github-app-token` pinned to a SHA) or a fine-grained personal access
