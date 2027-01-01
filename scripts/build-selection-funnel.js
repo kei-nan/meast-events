@@ -146,7 +146,13 @@ const funnel = {
     already_merged_into_curated: proposed.filter((e) => curatedQids.has(e.wikidata_qid)).length,
     pending_merge_new_events: pendingNew.length,
     pending_merge_new_events_without_location: pendingNew.filter((e) => e.location_quality === "none").length,
-    hard_excluded_no_wikipedia_summary_or_extract: enriched.filter((e) => e.exclusion_reason).length,
+    // Every enrichment exclusion (scripts/enrich-candidates.js exclusionReason), by reason: until 2027-01-01 this was one
+    // count named "hard_excluded_no_wikipedia_summary_or_extract", though most were no_tracked_country.
+    excluded_at_enrichment: enriched.filter((e) => e.exclusion_reason).length,
+    excluded_at_enrichment_by_reason: Object.fromEntries(
+      [...new Set(enriched.map((e) => e.exclusion_reason).filter(Boolean))].sort()
+        .map((reason) => [reason, enriched.filter((e) => e.exclusion_reason === reason).length]),
+    ),
   },
   shown_now: {
     curated_total: curated.length,

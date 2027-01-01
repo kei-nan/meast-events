@@ -1,5 +1,46 @@
 [
   {
+    "id": "south-arabia-during-world-war-i",
+    "title": "South Arabia during World War I",
+    "date_start": "1914-11-10",
+    "date_end": "1916-06-01",
+    "countries": [
+      "Yemen"
+    ],
+    "category": "war",
+    "category_group": "war",
+    "wikidata_classes": [
+      "military campaign",
+      "military operation",
+      "armed conflict"
+    ],
+    "retrieved_at": "2027-01-01T13:07:07.354Z",
+    "sitelinks": 13,
+    "wikidata_qid": "Q2333111",
+    "resolved_qid": "Q2333111",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I",
+    "extract": "The campaign in South Arabia during World War I was a minor military campaign for control of the port city of Aden, an important way station for ships on their way from Asia to the Suez Canal. The British Empire declared war on the Ottoman Empire on 5 November 1914, and the Ottomans responded with their own declaration on 11 November. From the beginning, the Ottomans had planned an invasion of Britain's Aden Protectorate in cooperation with the local Arab tribes. The Ottomans had gathered in some strength on the Cheikh Saïd, a peninsula which juts out into the Red Sea towards the island of Perim.\n\nAt the start of the war, the British had one force stationed in the Aden Protectorate, the Aden Brigade, which was part of the British Indian Army. In November 1914, an Ottoman force from Yemen attacked Aden but was driven off by the Brigade. The last Ottoman troops surrendered in March 1919.",
+    "coordinates": null,
+    "coordinate_source": null,
+    "location_quality": "none",
+    "needs_manual_coordinates": true,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q1765465",
+        "label": "Middle Eastern theater of World War I"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Middle Eastern theater of World War I\" (Q1765465); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "needs_review": true,
+    "date_end_precision": "month",
+    "wikidata_description": "1914 military campaign"
+  },
+  {
     "id": "kocgiri-rebellion",
     "title": "Koçgiri rebellion",
     "date_start": "1921-06-17",
@@ -220,6 +261,137 @@
     "wikidata_description": "PLO attack"
   },
   {
+    "id": "black-saturday-lebanon",
+    "title": "Black Saturday (Lebanon)",
+    "date_start": "1975-12-06",
+    "date_end": null,
+    "countries": [
+      "Lebanon"
+    ],
+    "category": "atrocity",
+    "category_group": "atrocity",
+    "wikidata_classes": [
+      "massacre",
+      "mass murder"
+    ],
+    "retrieved_at": "2027-01-01T13:07:13.859Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q661994",
+    "resolved_qid": "Q661994",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Saturday_(Lebanon)",
+    "extract": "Black Saturday (Arabic: السبت الأسود; French: Samedi noir) was the massacre of between 150 and 200 Lebanese Muslim and Druze civilians by Phalangist forces on Saturday 6 December 1975, during the early stages of the Lebanese Civil War. It set a precedent for later outbreaks of violence such as the Battle of the Hotels, the Karantina massacre and the Damour massacre.\n\nThe killings were led by Joseph Saade, a Phalangist whose son was killed in Fanar earlier that day along with three other young men while heading to a cinema in Brumana. The four young Christian men were found dead with axes and gunshots wounds on the Fanar road in Lebanon. Saade's first son was also murdered by Palestinian gunmen while participating in a rally paper in Beqaa earlier in 1975. The massacre accelerated the rapidly escalating civil war.",
+    "coordinates": {
+      "lat": 33.73333333,
+      "lon": 35.45
+    },
+    "coordinate_source": "wikipedia",
+    "location_quality": "precise",
+    "needs_manual_coordinates": false,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q208484",
+        "label": "Lebanese Civil War"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Lebanese Civil War\" (Q208484); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "needs_review": true,
+    "wikidata_description": "1975 massacre during the Lebanese Civil War"
+  },
+  {
+    "id": "vela-incident",
+    "title": "Vela incident",
+    "date_start": "1979-09-22",
+    "date_end": null,
+    "countries": [
+      "Israel/Palestine"
+    ],
+    "category": "war",
+    "category_group": "war",
+    "wikidata_classes": [
+      "nuclear weapons testing",
+      "military operation"
+    ],
+    "retrieved_at": "2027-01-01T13:07:05.153Z",
+    "sitelinks": 27,
+    "wikidata_qid": "Q1192659",
+    "resolved_qid": "Q1192659",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vela_incident",
+    "extract": "The Vela incident was an atmospheric nuclear explosion that occurred on 22 September 1979, near the South African territory of Prince Edward Islands in the Indian Ocean, roughly midway between Africa and Antarctica. This explosion is widely believed to have been an undeclared test of an Israeli nuclear weapon on the ocean surface, carried out with assistance from South Africa. Initially detected as a double flash of light by an American Vela satellite, further meteorological satellite, hydroacoustic, and radionuclide data support the event's identification as an atmospheric nuclear explosion.\n\nIn 1980, US president Jimmy Carter wrote in his diary, \"We have a growing belief among our scientists that the Israelis did indeed conduct a nuclear test explosion in the ocean near the southern end of Africa.\" Experts have suggested the weapon tested was a neutron bomb and/or nuclear artillery round, and that Israel may have carried out other nuclear tests.\n\nIt is the second most recent atmospheric nuclear explosion in history, preceding China's Operation 21-716 test in 1980. If conducted by Israel, it was in contravention of Israel's 1964 ratification of the Partial Nuclear Test Ban Treaty.\n\nThe previous 41 double flashes detected by the Vela satellites were caused by atmospheric nuclear tests. Some traces of potential nuclear fallout were detected in Australia but not New Zealand. Some information about the event remains classified by the United States government. Its Department of Defense initially suggested a combination of phenomena such as lightning and a meteoroid hitting the satellite.",
+    "coordinates": {
+      "lat": -47,
+      "lon": 40
+    },
+    "coordinate_source": "wikipedia",
+    "location_quality": "precise",
+    "needs_manual_coordinates": false,
+    "date_precision": "day",
+    "part_of": [],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "coordinate_far_from_countries: point is 8772 km from the nearest tagged country's reference point (Israel/Palestine)",
+      "coordinate_low_precision: the wikipedia coordinates (-47, 40) have at most one decimal place (about 11 km or coarser), so they mark an area, not the site; kept as the source gives them"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "wikidata_aliases": [
+      "South Atlantic Flash",
+      "Vela Incident",
+      "22 September 1979 Event"
+    ],
+    "needs_review": true,
+    "wikidata_description": "1979 unidentified double flash of light"
+  },
+  {
+    "id": "iraqi-invasion-of-iran",
+    "title": "Iraqi invasion of Iran",
+    "date_start": "1980-01-01",
+    "date_end": null,
+    "countries": [
+      "Iran",
+      "Iraq"
+    ],
+    "category": "mixed",
+    "category_group": "mixed",
+    "wikidata_classes": [
+      "invasion",
+      "military operation",
+      "armed conflict",
+      "political crisis",
+      "international crisis"
+    ],
+    "retrieved_at": "2027-01-01T13:07:08.942Z",
+    "sitelinks": 13,
+    "wikidata_qid": "Q5941438",
+    "resolved_qid": "Q5941438",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Iran",
+    "extract": "The Iraqi invasion of Iran began on 22 September 1980, sparking the Iran–Iraq War, and lasted until 5 December 1980. Ba'athist Iraq believed that Iran would not respond effectively due to internal socio-political turmoil caused by the country's Islamic Revolution one year earlier. However, Iraqi troops faced fierce Iranian resistance, which stalled their advance into western Iran. In two months, the invasion came to a halt after Iraq occupied more than 25,900 square kilometres (10,000 sq mi) of Iranian territory.\n\nOn 10 September 1980, Iraq, hoping to take advantage of a weakened Iran's consolidation of the Islamic Revolution, forcibly reclaimed territories in Zain al-Qaws and Saïf Saad; these had been promised to Iraq under the terms of the 1975 Algiers Agreement, but were never actually transferred. Both Iran and Iraq later declared the treaty as null and void, doing so on 14 September and 17 September, respectively. As a result, the only outstanding dispute along the Iran–Iraq border at the time of the Iraqi invasion on 22 September was the question of whether Iranian ships would fly Iraqi flags and pay navigation fees to Iraq while sailing through a stretch of the Shatt al-Arab spanning several kilometres. On 22 September, Iraqi aircraft pre-emptively bombarded ten Iranian airfields in an ultimately unsuccessful attempt to gain aerial superiority on the battlefield. On the next day, Iraqi troops crossed the international border in strength and advanced into Iran in three simultaneous thrusts along a front of approximately 644 kilometres (400 mi). Of Iraq's six divisions that were invading by land, four were sent to Iran's oil-rich Khuzestan in order to cut off Iranian access to the Shatt al-Arab and establish a territorial security zone.\n\nIraqi president Saddam Hussein presented the invasion as a strategically defensive measure to blunt the edge of Iranian politician Ruhollah Khomeini, who had risen to power as Iran's \"supreme leader\" and was attempting to export the Islamic Revolution to the Arab world. Saddam, as a secularist and an Arab nationalist, perceived Iran's Shia Islamism as an immediate and existential threat to his Ba'ath Party and thereby to Iraqi society as a whole. The Iraqi government sought to take control of the entire Shatt al-Arab in a rapid and decisive military campaign, believing that Iraq's victory in the broader conflict would humiliate Iran and lead to Khomeini's downfall, or, at the very least, thwart the new Iranian government's attempts to spread Khomeinism throughout the Muslim world. Saddam had also aspired to annex Khuzestan and saw the Islamic Revolution as an opportunity to do so, seeking to increase his country's prestige and power in the Arab world. To this end, his administration hoped that Iraq, as an Arab-majority country, could successfully exploit Arab separatism in Khuzestan to undermine Iran from within. In practice, these objectives failed to materialize and the majority of Iranian Arabs were indifferent to the pan-Arabism espoused by Iraq's Ba'athists.",
+    "coordinates": null,
+    "coordinate_source": null,
+    "location_quality": "none",
+    "needs_manual_coordinates": true,
+    "date_precision": "year",
+    "part_of": [
+      {
+        "qid": "Q82664",
+        "label": "Iran–Iraq War"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Iran–Iraq War\" (Q82664); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "wikidata_aliases": [
+      "1980 Iraqi invasion of Iran"
+    ],
+    "needs_review": true,
+    "wikidata_description": "part of Iran-Iraq War"
+  },
+  {
     "id": "operation-samen-ol-aemeh",
     "title": "Operation Samen-ol-A'emeh",
     "date_start": "1981-09-27",
@@ -372,6 +544,224 @@
     "wikidata_description": "2000 ongoing blockade of the Gaza Strip by Israel and Egypt"
   },
   {
+    "id": "battle-of-tal-afar-2005",
+    "title": "Battle of Tal Afar (2005)",
+    "date_start": "2005-09-01",
+    "date_end": "2005-09-18",
+    "countries": [
+      "Iraq"
+    ],
+    "category": "war",
+    "category_group": "war",
+    "wikidata_classes": [
+      "battle",
+      "siege",
+      "armed conflict",
+      "military operation"
+    ],
+    "retrieved_at": "2027-01-01T13:07:15.366Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q972831",
+    "resolved_qid": "Q972831",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Tal_Afar_(2005)",
+    "extract": "The Battle of Tal Afar also known as Operation Restoring Rights was a military offensive conducted by the United States Army and supported by Iraqi forces, to eliminate Al Qaeda in Iraq and other insurgents in the city of Tal Afar, Iraq in response to the increase of insurgent attacks against U.S. and Iraqi positions in the area and to end the brutal tactics against the population by the terrorists. Coalition Forces consisted of 3rd Armored Cavalry Regiment, elements of the 82nd Airborne Division, and two brigades of the Iraqi 3rd Division, all were under the command of Colonel H.R. McMaster. AQI had used the city as a staging ground for moving foreign fighters into Iraq since early 2005. The city was temporarily cleared for elections in 2005, but was not secured in a long-term view.\n\nThe offensive was launched on September 1, 2005, in a joint United States Army and the New Iraqi Army operation to destroy suspected insurgents' havens and base of operations in Tal Afar. The initial fighting was heavy, but most of the city was secured on September 3. Sporadic fighting and attacks would continue through most of September until the operation was declared finished on September 18.",
+    "coordinates": {
+      "lat": 36.3742,
+      "lon": 42.4536
+    },
+    "coordinate_source": "wikipedia",
+    "location_quality": "precise",
+    "needs_manual_coordinates": false,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q545449",
+        "label": "Iraq War"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Iraq War\" (Q545449); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "date_flags": [
+      "date_source_adjusted: Wikidata P585 2005-00-00 is only year precision and the item's start time (P580 2005-09-01, day precision) falls within that year; used P580 start time 2005-09-01"
+    ],
+    "needs_review": true,
+    "date_end_precision": "day",
+    "wikidata_description": "2005 siege"
+  },
+  {
+    "id": "tyre-raid",
+    "title": "Tyre raid",
+    "date_start": "2006-08-05",
+    "date_end": null,
+    "countries": [
+      "Lebanon"
+    ],
+    "category": "war",
+    "category_group": "war",
+    "wikidata_classes": [
+      "military raid",
+      "armed conflict",
+      "military operation"
+    ],
+    "retrieved_at": "2027-01-01T13:07:18.647Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q2628926",
+    "resolved_qid": "Q2628926",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tyre_raid",
+    "extract": "The Tyre raid was a night mission by the Israel Defense Forces naval commando unit, Shayetet 13, in Tyre, South Lebanon, on August 5, 2006. The target was an apartment building, allegedly housing Hezbollah leaders responsible for the rocket attack on Hadera a day earlier. The entire operation lasted 1 hour and 45 minutes.",
+    "coordinates": null,
+    "coordinate_source": null,
+    "location_quality": "none",
+    "needs_manual_coordinates": true,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q49104",
+        "label": "2006 Lebanon War"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"2006 Lebanon War\" (Q49104); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "needs_review": true,
+    "wikidata_description": "Israeli operation in the 2006 Lebanon War"
+  },
+  {
+    "id": "2007-temple-of-awwam-bombing",
+    "title": "2007 Temple of Awwam bombing",
+    "date_start": "2007-07-02",
+    "date_end": null,
+    "countries": [
+      "Yemen"
+    ],
+    "category": "terrorism",
+    "category_group": "terrorism",
+    "wikidata_classes": [
+      "suicide car bombing",
+      "Wikinews article",
+      "terrorist attack",
+      "suicide attack"
+    ],
+    "retrieved_at": "2027-01-01T13:07:21.761Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q4568586",
+    "resolved_qid": "Q4568586",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2007_Temple_of_Awwam_bombing",
+    "extract": "On 2 July 2007, a suicide attack involving a car bomb took place at the Temple of Awwam, a popular tourist attraction in Marib Governorate, Yemen. The attack was perpetrated by al-Qaeda in Yemen, partly as a means to demonstrate its resurgence since the previous year. A cell of militants recruited and trained 21-year-old Abdu Muhammad Sa'ad Ahmed Ruhayqah to drive a explosive-laden car into a convoy of tourists from Spain who were set to visit the temple. On the day of the bombing, Ruhayqah parked his car by the road leading to the temple and then rammed it into the four-vehicle tourist convoy as it was exiting the site. Eight tourists and two Yemeni drivers were killed, while an additional five tourists, two drivers and four security personnel were left injured.\n\nA joint investigation into the bombing was initiated by the Audiencia Nacional in Spain with participation from Yemeni investigators. An 11-man al-Qaeda cell was publicly identified in August by Yemeni authorities as the perpetrators of the attack, none of whom were in custody by that point. As time went on, cooperation between Spanish and Yemeni authorities had waned, leading to the Audiencia Nacional closing their case in 2011. Raids undertaken by Yemeni security forces had killed several suspects connected in the bombing, including Egyptian militant Ahmed Bassiouni Dewidar as well as Ali bin Ali Douha, head of the cell in Marib responsible for it. In 2015, an alleged former al-Qaeda informant claimed he had warned the Yemeni government of the attack multiple times prior to its occurrence but was ignored.\n\nThe attack was met with condemnation from Yemeni and Spanish officials and demonstrations against it from people in both countries. It had a notable negative impact on tourism in Yemen, and was indicative of the renewed threat posed by al-Qaeda.",
+    "coordinates": {
+      "lat": 15.40583333,
+      "lon": 45.35472222
+    },
+    "coordinate_source": "wikipedia",
+    "location_quality": "precise",
+    "needs_manual_coordinates": false,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q286436",
+        "label": "Al-Qaeda insurgency in Yemen"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Al-Qaeda insurgency in Yemen\" (Q286436); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "wikidata_aliases": [
+      "2007 attack on tourists in Yemen",
+      "Suicide attack at Yemen shrine leaves nine dead"
+    ],
+    "needs_review": true,
+    "wikidata_description": "suicide car bombing and casualties in Marib"
+  },
+  {
+    "id": "2012-yemeni-presidential-election",
+    "title": "2012 Yemeni presidential election",
+    "date_start": "2012-02-21",
+    "date_end": null,
+    "countries": [
+      "Yemen"
+    ],
+    "category": "political",
+    "category_group": "political",
+    "wikidata_classes": [
+      "presidential election",
+      "public election"
+    ],
+    "retrieved_at": "2027-01-01T13:07:17.121Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q1609622",
+    "resolved_qid": "Q1609622",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2012_Yemeni_presidential_election",
+    "extract": "Presidential elections were held in Yemen on 21 February 2012. Acting President Abdrabbuh Mansur Hadi was the only candidate, and was subsequently sworn into office on 25 February 2012. As of 2025 this is the last presidential election in Yemen, as the country descended into civil war two years later.",
+    "coordinates": null,
+    "coordinate_source": null,
+    "location_quality": "none",
+    "needs_manual_coordinates": true,
+    "date_precision": "day",
+    "part_of": [],
+    "possible_duplicates": [],
+    "review_reasons": [],
+    "extract_retrieved_at": "2027-01-01",
+    "wikidata_aliases": [
+      "Yemeni presidential election, 2012"
+    ],
+    "needs_review": false,
+    "wikidata_description": "election"
+  },
+  {
+    "id": "battle-of-hawija",
+    "title": "Battle of Hawija",
+    "date_start": "2017-09-20",
+    "date_end": "2017-10-08",
+    "countries": [
+      "Iraq"
+    ],
+    "category": "war",
+    "category_group": "war",
+    "wikidata_classes": [
+      "battle",
+      "armed conflict",
+      "military operation"
+    ],
+    "retrieved_at": "2027-01-01T13:07:23.313Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q40532579",
+    "resolved_qid": "Q40532579",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Hawija",
+    "extract": "The Battle of Hawija was an offensive launched in September 2017 by the Iraqi Army, in order to recapture the town of Hawija and the surrounding areas from the ISIS.\n\nThe offensive was concurrent with the 2017 Central Syria campaign by the Syrian Army to capture IS territory towards Deir ez-Zor, as well as with the Raqqa campaign (2016–17) conducted by the Syrian Democratic Forces (SDF) against IS's de facto capital city and stronghold in Syria.",
+    "coordinates": {
+      "lat": 35.323333333333,
+      "lon": 43.773888888889
+    },
+    "coordinate_source": "wikidata",
+    "location_quality": "precise",
+    "needs_manual_coordinates": false,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q17984356",
+        "label": "Iraqi Civil War of 2014–2017"
+      }
+    ],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Iraqi Civil War of 2014–2017\" (Q17984356); it may overlap with that larger event"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "wikidata_aliases": [
+      "Battle of Hawija"
+    ],
+    "needs_review": true,
+    "date_end_precision": "day",
+    "wikidata_description": "2017 military conflict in Iraq"
+  },
+  {
     "id": "operation-northern-shield",
     "title": "Operation Northern Shield",
     "date_start": "2018-12-04",
@@ -454,6 +844,65 @@
     ],
     "needs_review": true,
     "wikidata_description": "U.S. military operation in Barisha, Syria"
+  },
+  {
+    "id": "israeli-bombing-of-the-gaza-strip",
+    "title": "Israeli bombing of the Gaza Strip",
+    "date_start": "2023-10-07",
+    "date_end": null,
+    "countries": [
+      "Israel/Palestine"
+    ],
+    "category": "atrocity",
+    "category_group": "atrocity",
+    "wikidata_classes": [
+      "carpet bombing",
+      "indiscriminate attack",
+      "war crime",
+      "armed conflict",
+      "airstrike",
+      "bombardment",
+      "military operation"
+    ],
+    "retrieved_at": "2027-01-01T13:07:24.911Z",
+    "sitelinks": 10,
+    "wikidata_qid": "Q124618378",
+    "resolved_qid": "Q124618378",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip",
+    "extract": "The Israeli Air Force has conducted numerous concerted aerial bombardment campaigns on the Gaza Strip during the Gaza war. Since the de jure enactment of a ceasefire deal in October 2025, strikes – although less frequently – have continued, in violation of the deal.\n\nThe bombing, combined with other simultaneous Israeli military actions in Gaza, killed at least 72,000 Palestinians (mostly civilians), which is between 3% and 4% of the total population of the territory, and damaged or destroyed Palestinian schools, hospitals, mosques, churches, and other civilian infrastructure including refugee camps.\n\nIsrael said the bombing was targeted, and by October 2024, Israel said it bombed 40,000 targets in the Gaza Strip. According to Israeli military intelligence members, software, working with data from a mass surveillance system, generated a list of thousands of persons suspected to be members of the military wing of Hamas or Palestinian Islamic Jihad; then their family homes were bombed by the air force when these persons were home.\n\nBy one estimate, as of April 2024 the bomb tonnage dropped on Gaza was more than 70,000 tonnes, surpassing the combined bomb tonnage dropped on Dresden, Hamburg, and London in World War II. Satellite imagery showed at least 69% of all buildings were damaged or destroyed, which surpasses the scale of destruction in Cologne and Dresden and approaches that of Hamburg during World War II. An analysis in The Lancet concluded that, as of January 2025, official figures significantly under-report mortality; the analysis estimated 64,260 deaths from traumatic injury up to 30 June 2024, and when extended to October 2024 likely exceeding 70,000. The recorded death toll, per the Gaza Health Ministry and as of August 2026, is over 73,000, not including those missing and presumed dead. Researchers have estimated the percentage of civilians among the fatalities at not less than 80%.\n\nThe aerial bombing and artillery shelling campaign has been accompanied or followed by destruction of infrastructure by other means. Areas including Rafah have been razed to the ground in a planned way, by means of controlled demolitions and bulldozing.\n\nIsrael has faced accusations of war crimes and genocide due to the large number of civilian casualties and the large percentage of civilian infrastructure destroyed. Israel ordered civilians evacuate, and threatened that civilians who did not evacuate would be considered \"an accomplice in a terrorist organisation\", thus implying legitimacy for their bombing. Israel stated that its struck targets were used by Hamas, but an Airwars analysis did not find evidence of militant presence in most Israeli airstrikes in October 2023. The United Nations reported that 86% of the Gaza Strip was under Israeli evacuation orders. In 2024, satellite data analysis indicated that 80% of the buildings in northern Gaza had been damaged or destroyed.",
+    "coordinates": {
+      "lat": 31.45,
+      "lon": 34.4
+    },
+    "coordinate_source": "wikipedia",
+    "location_quality": "precise",
+    "needs_manual_coordinates": false,
+    "date_precision": "day",
+    "part_of": [
+      {
+        "qid": "Q122962941",
+        "label": "Gaza War"
+      }
+    ],
+    "possible_duplicates": [
+      {
+        "id": "israeli-invasion-of-the-gaza-strip",
+        "title": "Israeli invasion of the Gaza Strip",
+        "reason": "similar title, date within 1 year and nearby / same country"
+      }
+    ],
+    "review_reasons": [
+      "part_of: Wikidata (P361) lists this event as part of \"Gaza War\" (Q122962941); it may overlap with that larger event",
+      "possible_duplicate: possible duplicate of \"Israeli invasion of the Gaza Strip\" (israeli-invasion-of-the-gaza-strip) - similar title, date within 1 year and nearby / same country"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "wikidata_aliases": [
+      "bombing of Gaza",
+      "airstrikes during the Israel–Hamas war",
+      "Israeli bombing of the Gaza Strip"
+    ],
+    "needs_review": true,
+    "wikidata_description": "Israeli aerial bombing attack on the Gaza Strip"
   },
   {
     "id": "31-october-2023-jabalia-refugee-camp-airstrike",
@@ -627,5 +1076,38 @@
     "extract_retrieved_at": "2026-11-04",
     "needs_review": true,
     "wikidata_description": "2026 geopolitical and economic crisis in Iran"
+  },
+  {
+    "id": "protests-against-the-eisenkot-government",
+    "title": "Protests against the Eisenkot government",
+    "date_start": "2026-12-01",
+    "date_end": null,
+    "countries": [
+      "Israel/Palestine"
+    ],
+    "category": "protest",
+    "category_group": "protest",
+    "wikidata_classes": [
+      "protest"
+    ],
+    "retrieved_at": "2027-01-01T13:07:12.271Z",
+    "sitelinks": 11,
+    "wikidata_qid": "Q142827249",
+    "resolved_qid": "Q142827249",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government",
+    "extract": "Far-right protests and riots have taken place in Israel since 12 December against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election.\n\nThe protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu. Demonstrators have rallied against the new government and its reliance on votes from Arab members of the Knesset; some have threatened officials, attacked Arab citizens, and chanted anti-Arab slogans. The violent unrest during the protests has drawn comparisons from observers to the violence preceding the 1995 assassination of prime minister Yitzhak Rabin, with Avigdor Lieberman and Yair Golan, the defense minister and public security minister of the newly-formed government, respectively, referring to the riots as \"Netanyahu's intifada\".",
+    "coordinates": null,
+    "coordinate_source": null,
+    "location_quality": "none",
+    "needs_manual_coordinates": true,
+    "date_precision": "month",
+    "part_of": [],
+    "possible_duplicates": [],
+    "review_reasons": [
+      "month_precision_day_in_lead: date_start 2026-12-01 has only month precision in Wikidata, but the first sentence of the Wikipedia lead names 2026-12-10; the stored day is a placeholder"
+    ],
+    "extract_retrieved_at": "2027-01-01",
+    "needs_review": true,
+    "wikidata_description": "2026 anti-government protests in Israel"
   }
 ]

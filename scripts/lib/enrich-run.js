@@ -6,6 +6,8 @@
 //   - reuseRecord (--reuse): only a clean record of the same article is reused, and the fields the candidate file gives
 //     (countries, sitelinks, classes, description) are taken from the CURRENT candidate, not the stale copy.
 //   - withoutCurated: curated events (data/events.json, by QID) are never re-proposed.
+//   - notYetHappened: inclusion rule 3 ("from 1900 to the present"). Discovery queries allow dates up to next year
+//     (a year filter), so a scheduled event such as an upcoming election reaches enrichment and is excluded here.
 //   - fetchErrors: records whose fetch failed (network/API error). They must never be reused or written as if the
 //     event were excluded on its merits.
 import { EVENT_CLASSES } from "./event-classes.js";
@@ -88,4 +90,7 @@ export function withoutCurated(records, curated) {
 }
 
 /** The records whose fetch failed. */
+/** True when the event starts after `today` (YYYY-MM-DD, the run's date): it has not happened yet (rule 3). */
+export const notYetHappened = (record, today) => typeof record.date_start === "string" && record.date_start > today;
+
 export const fetchErrors = (results) => results.filter((r) => r.exclusion_reason === FETCH_ERROR);

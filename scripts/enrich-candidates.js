@@ -81,6 +81,7 @@ import {
   candidateFields,
   withoutCurated,
   fetchErrors,
+  notYetHappened,
   manyCountriesFlag,
   reuseRecord,
   setReason,
@@ -208,11 +209,12 @@ async function resolveCandidate(candidate, index, total) {
   };
 }
 
-function exclusionReason(r) {
+function exclusionReason(r, today) {
   if (r.error) return "no_wikipedia_summary";
   if (!r.extract || !r.extract.trim()) return "empty_extract";
   if (!hasTrackedCountry(r)) return "no_tracked_country"; // inclusion rule 2, after the location rule and fixes
   if (notEventClasses(r.wikidata_classes).length) return "not_an_event"; // a person, organisation, state or country history
+  if (notYetHappened(r, today)) return "not_yet_happened"; // inclusion rule 3: a scheduled event, proposed once its date has passed
   return null; // v2.1: no-coordinate and date-order-invalid events are kept (flagged), not excluded
 }
 
@@ -450,7 +452,8 @@ ${m}      `),
   }
 
   // ---- finalise ----
-  for (const r of results) if (!r.error) r.exclusion_reason = exclusionReason(r);
+  const today = new Date().toISOString().slice(0, 10);
+  for (const r of results) if (!r.error) r.exclusion_reason = exclusionReason(r, today);
   // Duplicate hints may only point at records that are published next to the event: curated events and proposed
   // events that are neither excluded here nor left out by review (data/proposed-exclusions.json). A hint to a record
   // that is never published is a dangling id (e.g. october-7-attacks -> ein-hashlosha-massacre, a redirect duplicate
