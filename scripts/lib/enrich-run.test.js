@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { boundedRunError, reuseRecord, fetchErrors, candidateFields, setReason, withoutCurated, FETCH_ERROR } from "./enrich-run.js";
+import { boundedRunError, reuseRecord, fetchErrors, candidateFields, setReason, withoutCurated, notYetHappened, FETCH_ERROR } from "./enrich-run.js";
 
 test("boundedRunError: a bounded run needs --keep-existing or --out-suffix; a full run may write", () => {
   assert.equal(boundedRunError({}), null);
@@ -84,4 +84,12 @@ test("withoutCurated: curated QIDs are left out whatever the stale already_curat
   assert.deepEqual(withoutCurated(candidates, curated).map((c) => c.wikidata_qid), ["Q2", "Q3"]);
   assert.deepEqual(withoutCurated(candidates, []).length, 3);
   assert.deepEqual(withoutCurated(null, curated), []);
+});
+
+test("notYetHappened: an event that starts after the run's date fails rule 3 (the 2027 Palestinian legislative election, run of 2027-01-01)", () => {
+  assert.equal(notYetHappened({ date_start: "2027-09-11" }, "2027-01-01"), true);
+  assert.equal(notYetHappened({ date_start: "2027-01-01" }, "2027-01-01"), false); // today counts as the present
+  assert.equal(notYetHappened({ date_start: "2026-12-06" }, "2027-01-01"), false);
+  assert.equal(notYetHappened({ date_start: "2027-09-11" }, "2027-09-12"), false); // proposed once its date has passed
+  assert.equal(notYetHappened({ date_start: null }, "2027-01-01"), false);
 });

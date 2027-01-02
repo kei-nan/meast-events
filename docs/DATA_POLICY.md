@@ -263,7 +263,10 @@ An event is **proposed** (written to `data/events.proposed.json`) if and only if
    edited on 2026-08-07, so the cause is on the query side; it was not traced further). Code: `scripts/lib/predecessor.js`, run by
    `scripts/discover-events.js` (`--predecessors-only` adds only that pass's new items to `data/event-candidates.json`); such events carry
    the review note `country_via_predecessor_state`, which names the state and the evidence.
-3. **Time.** It has a date (`P585` point in time, else `P580` start time) from 1900 to the present.
+3. **Time.** It has a date (`P585` point in time, else `P580` start time) from 1900 to the present. The discovery queries filter by year and allow
+   next year, so a scheduled event reaches enrichment. Since 2027-01-01, `scripts/enrich-candidates.js` excludes one that starts after the day of
+   the run (`exclusion_reason: not_yet_happened`, `notYetHappened` in `scripts/lib/enrich-run.js`) and proposes it in the first run after its date.
+   The first was the 2027 Palestinian legislative election (Q3513191), scheduled for 2027-09-11.
 4. **Significance.** Its Wikidata item has **at least 10 sitelinks** (`INCLUSION_MIN_SITELINKS`) and has an **English Wikipedia article**, or an English
    Wikipedia title that redirects into one (see "Events without an article of their own" below).
 5. **Basic integrity.** Wikipedia returned a summary with a non-empty extract.

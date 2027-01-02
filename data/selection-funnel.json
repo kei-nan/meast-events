@@ -6,48 +6,52 @@
     {
       "stage": "raw_candidates",
       "label": "Raw Wikidata candidates (40 event classes, 15 tracked countries, dated 1900+)",
-      "count": 5148
+      "count": 6191
     },
     {
       "stage": "english_article",
       "label": "Has an English Wikipedia article",
-      "count": 3247,
-      "removed": 1901,
+      "count": 3326,
+      "removed": 2865,
       "removed_by_reason": {
-        "no_english_article": 1901
+        "no_english_article": 2865
       }
     },
     {
       "stage": "sitelinks",
       "label": "At least 10 sitelinks (all Wikimedia projects)",
-      "count": 818,
-      "removed": 2429,
+      "count": 831,
+      "removed": 2495,
       "removed_by_reason": {
-        "fewer_than_min_sitelinks": 2429
+        "fewer_than_min_sitelinks": 2495
       }
     },
     {
       "stage": "enrichment",
       "label": "Resolved against Wikipedia + Wikidata and proposed (already-curated items are not re-proposed)",
-      "count": 818,
+      "count": 831,
       "removed": 0,
       "removed_by_reason": {},
       "note": "Since data shape v2.1 no candidate is removed here for lacking coordinates or for a Wikidata date-order error; they are kept and flagged.",
       "of_which": {
         "already_curated_seed_events_found_by_discovery": 520,
-        "enriched_and_proposed": 298
+        "enriched_and_proposed": 311
       }
     }
   ],
   "proposed_breakdown": {
-    "proposed_total": 15,
-    "location_quality_none_no_map_marker": 9,
+    "proposed_total": 26,
+    "location_quality_none_no_map_marker": 14,
     "date_order_invalid_flagged_and_kept": 1,
     "excluded_as_redirect_duplicates_by_review": 0,
     "already_merged_into_curated": 0,
-    "pending_merge_new_events": 15,
-    "pending_merge_new_events_without_location": 9,
-    "hard_excluded_no_wikipedia_summary_or_extract": 29
+    "pending_merge_new_events": 26,
+    "pending_merge_new_events_without_location": 14,
+    "excluded_at_enrichment": 31,
+    "excluded_at_enrichment_by_reason": {
+      "no_tracked_country": 30,
+      "not_yet_happened": 1
+    }
   },
   "shown_now": {
     "curated_total": 815,
@@ -68,15 +72,15 @@
   "sitelink_measurement": {
     "rule_uses": "sitelinks across ALL Wikimedia projects (Wikidata wikibase:sitelinks: Wikipedias + Wikisource, Wikiquote, Commons, ...)",
     "threshold": 10,
-    "candidates_measured": 5072,
-    "candidates_with_english_article": 3201,
-    "pass_by_all_projects": 802,
-    "pass_by_wikipedia_editions_only": 761,
+    "candidates_measured": 6189,
+    "candidates_with_english_article": 3325,
+    "pass_by_all_projects": 831,
+    "pass_by_wikipedia_editions_only": 790,
     "pass_by_all_projects_but_not_wikipedia_only": 41,
     "pass_by_wikipedia_only_but_not_all_projects": 0,
     "median_all_projects_of_passing": 16,
     "median_wikipedia_editions_of_passing": 15,
-    "mismatch_between_discovery_sitelinks_and_fresh_count": 14
+    "mismatch_between_discovery_sitelinks_and_fresh_count": 8
   },
   "breakdowns": {
     "by_country": {
@@ -90,38 +94,38 @@
         "in_curated": 25
       },
       "Egypt": {
-        "raw": 319,
-        "no_english_article": 58,
-        "fewer_than_min_sitelinks": 156,
+        "raw": 324,
+        "no_english_article": 60,
+        "fewer_than_min_sitelinks": 159,
         "passed_filters": 105,
         "proposed_location_none": 26,
         "date_order_flagged": 1,
         "in_curated": 78
       },
       "Iran": {
-        "raw": 401,
-        "no_english_article": 75,
-        "fewer_than_min_sitelinks": 217,
-        "passed_filters": 109,
-        "proposed_location_none": 38,
+        "raw": 407,
+        "no_english_article": 77,
+        "fewer_than_min_sitelinks": 220,
+        "passed_filters": 110,
+        "proposed_location_none": 39,
         "date_order_flagged": 0,
         "in_curated": 106
       },
       "Iraq": {
-        "raw": 650,
+        "raw": 667,
         "no_english_article": 62,
-        "fewer_than_min_sitelinks": 451,
-        "passed_filters": 137,
-        "proposed_location_none": 29,
+        "fewer_than_min_sitelinks": 465,
+        "passed_filters": 140,
+        "proposed_location_none": 30,
         "date_order_flagged": 1,
         "in_curated": 135
       },
       "Israel/Palestine": {
-        "raw": 1245,
-        "no_english_article": 498,
-        "fewer_than_min_sitelinks": 506,
-        "passed_filters": 241,
-        "proposed_location_none": 59,
+        "raw": 1277,
+        "no_english_article": 510,
+        "fewer_than_min_sitelinks": 522,
+        "passed_filters": 245,
+        "proposed_location_none": 61,
         "date_order_flagged": 2,
         "in_curated": 211
       },
@@ -144,17 +148,17 @@
         "in_curated": 28
       },
       "Lebanon": {
-        "raw": 322,
-        "no_english_article": 38,
-        "fewer_than_min_sitelinks": 196,
-        "passed_filters": 88,
-        "proposed_location_none": 24,
+        "raw": 330,
+        "no_english_article": 41,
+        "fewer_than_min_sitelinks": 199,
+        "passed_filters": 90,
+        "proposed_location_none": 25,
         "date_order_flagged": 1,
         "in_curated": 66
       },
       "Oman": {
-        "raw": 73,
-        "no_english_article": 8,
+        "raw": 74,
+        "no_english_article": 9,
         "fewer_than_min_sitelinks": 40,
         "passed_filters": 25,
         "proposed_location_none": 7,
@@ -171,85 +175,85 @@
         "in_curated": 27
       },
       "Saudi Arabia": {
-        "raw": 144,
-        "no_english_article": 22,
-        "fewer_than_min_sitelinks": 73,
+        "raw": 147,
+        "no_english_article": 24,
+        "fewer_than_min_sitelinks": 74,
         "passed_filters": 49,
         "proposed_location_none": 9,
         "date_order_flagged": 1,
         "in_curated": 48
       },
       "Syria": {
-        "raw": 620,
-        "no_english_article": 64,
-        "fewer_than_min_sitelinks": 410,
+        "raw": 643,
+        "no_english_article": 66,
+        "fewer_than_min_sitelinks": 431,
         "passed_filters": 146,
         "proposed_location_none": 42,
         "date_order_flagged": 1,
         "in_curated": 122
       },
       "Turkey": {
-        "raw": 1609,
-        "no_english_article": 1122,
-        "fewer_than_min_sitelinks": 323,
-        "passed_filters": 164,
-        "proposed_location_none": 44,
+        "raw": 2562,
+        "no_english_article": 2067,
+        "fewer_than_min_sitelinks": 330,
+        "passed_filters": 165,
+        "proposed_location_none": 45,
         "date_order_flagged": 0,
         "in_curated": 138
       },
       "UAE": {
-        "raw": 77,
-        "no_english_article": 8,
-        "fewer_than_min_sitelinks": 39,
+        "raw": 79,
+        "no_english_article": 9,
+        "fewer_than_min_sitelinks": 40,
         "passed_filters": 30,
         "proposed_location_none": 9,
         "date_order_flagged": 1,
         "in_curated": 28
       },
       "Yemen": {
-        "raw": 184,
+        "raw": 192,
         "no_english_article": 27,
-        "fewer_than_min_sitelinks": 113,
-        "passed_filters": 44,
-        "proposed_location_none": 12,
+        "fewer_than_min_sitelinks": 118,
+        "passed_filters": 47,
+        "proposed_location_none": 14,
         "date_order_flagged": 1,
         "in_curated": 42
       }
     },
     "by_class": {
       "war": {
-        "raw": 67,
+        "raw": 69,
         "no_english_article": 2,
-        "fewer_than_min_sitelinks": 20,
+        "fewer_than_min_sitelinks": 22,
         "passed_filters": 45,
         "proposed_location_none": 2,
         "date_order_flagged": 0,
         "in_curated": 44
       },
       "armed conflict": {
-        "raw": 1444,
-        "no_english_article": 188,
-        "fewer_than_min_sitelinks": 892,
-        "passed_filters": 364,
-        "proposed_location_none": 62,
+        "raw": 1489,
+        "no_english_article": 192,
+        "fewer_than_min_sitelinks": 926,
+        "passed_filters": 371,
+        "proposed_location_none": 66,
         "date_order_flagged": 1,
         "in_curated": 345
       },
       "political crisis": {
-        "raw": 110,
+        "raw": 114,
         "no_english_article": 11,
-        "fewer_than_min_sitelinks": 65,
-        "passed_filters": 34,
-        "proposed_location_none": 17,
+        "fewer_than_min_sitelinks": 68,
+        "passed_filters": 35,
+        "proposed_location_none": 18,
         "date_order_flagged": 0,
         "in_curated": 34
       },
       "international crisis": {
-        "raw": 69,
+        "raw": 73,
         "no_english_article": 5,
-        "fewer_than_min_sitelinks": 34,
-        "passed_filters": 30,
-        "proposed_location_none": 15,
+        "fewer_than_min_sitelinks": 37,
+        "passed_filters": 31,
+        "proposed_location_none": 16,
         "date_order_flagged": 0,
         "in_curated": 30
       },
@@ -263,38 +267,38 @@
         "in_curated": 8
       },
       "rebellion": {
-        "raw": 107,
+        "raw": 111,
         "no_english_article": 12,
-        "fewer_than_min_sitelinks": 62,
+        "fewer_than_min_sitelinks": 66,
         "passed_filters": 33,
         "proposed_location_none": 0,
         "date_order_flagged": 0,
         "in_curated": 33
       },
       "protest": {
-        "raw": 178,
+        "raw": 182,
         "no_english_article": 46,
-        "fewer_than_min_sitelinks": 94,
-        "passed_filters": 38,
-        "proposed_location_none": 22,
+        "fewer_than_min_sitelinks": 97,
+        "passed_filters": 39,
+        "proposed_location_none": 23,
         "date_order_flagged": 0,
         "in_curated": 38
       },
       "military operation": {
-        "raw": 1498,
-        "no_english_article": 239,
-        "fewer_than_min_sitelinks": 904,
-        "passed_filters": 355,
-        "proposed_location_none": 56,
+        "raw": 1542,
+        "no_english_article": 244,
+        "fewer_than_min_sitelinks": 935,
+        "passed_filters": 363,
+        "proposed_location_none": 60,
         "date_order_flagged": 0,
         "in_curated": 317
       },
       "military campaign": {
-        "raw": 47,
+        "raw": 50,
         "no_english_article": 8,
-        "fewer_than_min_sitelinks": 26,
-        "passed_filters": 13,
-        "proposed_location_none": 6,
+        "fewer_than_min_sitelinks": 27,
+        "passed_filters": 15,
+        "proposed_location_none": 8,
         "date_order_flagged": 0,
         "in_curated": 11
       },
@@ -308,10 +312,10 @@
         "in_curated": 7
       },
       "mass murder": {
-        "raw": 587,
-        "no_english_article": 272,
-        "fewer_than_min_sitelinks": 221,
-        "passed_filters": 94,
+        "raw": 588,
+        "no_english_article": 273,
+        "fewer_than_min_sitelinks": 220,
+        "passed_filters": 95,
         "proposed_location_none": 6,
         "date_order_flagged": 0,
         "in_curated": 93
@@ -328,8 +332,8 @@
       "war crime": {
         "raw": 132,
         "no_english_article": 65,
-        "fewer_than_min_sitelinks": 46,
-        "passed_filters": 21,
+        "fewer_than_min_sitelinks": 45,
+        "passed_filters": 22,
         "proposed_location_none": 0,
         "date_order_flagged": 0,
         "in_curated": 20
@@ -344,8 +348,8 @@
         "in_curated": 6
       },
       "treaty": {
-        "raw": 43,
-        "no_english_article": 9,
+        "raw": 44,
+        "no_english_article": 10,
         "fewer_than_min_sitelinks": 9,
         "passed_filters": 25,
         "proposed_location_none": 0,
@@ -362,8 +366,8 @@
         "in_curated": 14
       },
       "summit": {
-        "raw": 52,
-        "no_english_article": 19,
+        "raw": 53,
+        "no_english_article": 20,
         "fewer_than_min_sitelinks": 25,
         "passed_filters": 8,
         "proposed_location_none": 4,
@@ -382,17 +386,17 @@
       "massacre": {
         "raw": 496,
         "no_english_article": 247,
-        "fewer_than_min_sitelinks": 182,
-        "passed_filters": 67,
+        "fewer_than_min_sitelinks": 181,
+        "passed_filters": 68,
         "proposed_location_none": 1,
         "date_order_flagged": 0,
         "in_curated": 66
       },
       "terrorist attack": {
-        "raw": 711,
-        "no_english_article": 195,
-        "fewer_than_min_sitelinks": 434,
-        "passed_filters": 82,
+        "raw": 718,
+        "no_english_article": 197,
+        "fewer_than_min_sitelinks": 438,
+        "passed_filters": 83,
         "proposed_location_none": 0,
         "date_order_flagged": 1,
         "in_curated": 80
@@ -407,10 +411,10 @@
         "in_curated": 3
       },
       "suicide attack": {
-        "raw": 210,
+        "raw": 214,
         "no_english_article": 16,
-        "fewer_than_min_sitelinks": 157,
-        "passed_filters": 37,
+        "fewer_than_min_sitelinks": 160,
+        "passed_filters": 38,
         "proposed_location_none": 1,
         "date_order_flagged": 0,
         "in_curated": 37
@@ -434,35 +438,35 @@
         "in_curated": 3
       },
       "airstrike": {
-        "raw": 245,
+        "raw": 249,
         "no_english_article": 44,
-        "fewer_than_min_sitelinks": 157,
-        "passed_filters": 44,
+        "fewer_than_min_sitelinks": 160,
+        "passed_filters": 45,
         "proposed_location_none": 12,
         "date_order_flagged": 0,
         "in_curated": 43
       },
       "bombardment": {
-        "raw": 261,
+        "raw": 265,
         "no_english_article": 48,
-        "fewer_than_min_sitelinks": 164,
-        "passed_filters": 49,
+        "fewer_than_min_sitelinks": 167,
+        "passed_filters": 50,
         "proposed_location_none": 14,
         "date_order_flagged": 0,
         "in_curated": 48
       },
       "battle": {
-        "raw": 625,
-        "no_english_article": 83,
-        "fewer_than_min_sitelinks": 396,
-        "passed_filters": 146,
+        "raw": 636,
+        "no_english_article": 86,
+        "fewer_than_min_sitelinks": 402,
+        "passed_filters": 148,
         "proposed_location_none": 1,
         "date_order_flagged": 0,
         "in_curated": 133
       },
       "assassination": {
-        "raw": 46,
-        "no_english_article": 13,
+        "raw": 47,
+        "no_english_article": 14,
         "fewer_than_min_sitelinks": 18,
         "passed_filters": 15,
         "proposed_location_none": 0,
@@ -506,19 +510,19 @@
         "in_curated": 8
       },
       "public election": {
-        "raw": 1675,
-        "no_english_article": 1067,
-        "fewer_than_min_sitelinks": 517,
-        "passed_filters": 91,
-        "proposed_location_none": 91,
+        "raw": 2652,
+        "no_english_article": 2023,
+        "fewer_than_min_sitelinks": 536,
+        "passed_filters": 93,
+        "proposed_location_none": 93,
         "date_order_flagged": 0,
         "in_curated": 91
       },
       "siege": {
         "raw": 74,
         "no_english_article": 16,
-        "fewer_than_min_sitelinks": 40,
-        "passed_filters": 18,
+        "fewer_than_min_sitelinks": 39,
+        "passed_filters": 19,
         "proposed_location_none": 0,
         "date_order_flagged": 0,
         "in_curated": 18
@@ -571,29 +575,29 @@
     },
     "by_group": {
       "war": {
-        "raw": 1495,
-        "no_english_article": 220,
-        "fewer_than_min_sitelinks": 904,
-        "passed_filters": 371,
-        "proposed_location_none": 65,
+        "raw": 1541,
+        "no_english_article": 225,
+        "fewer_than_min_sitelinks": 939,
+        "passed_filters": 377,
+        "proposed_location_none": 68,
         "date_order_flagged": 1,
         "in_curated": 331
       },
       "political": {
-        "raw": 1824,
-        "no_english_article": 1086,
-        "fewer_than_min_sitelinks": 603,
-        "passed_filters": 135,
-        "proposed_location_none": 99,
+        "raw": 2801,
+        "no_english_article": 2041,
+        "fewer_than_min_sitelinks": 623,
+        "passed_filters": 137,
+        "proposed_location_none": 101,
         "date_order_flagged": 0,
         "in_curated": 135
       },
       "mixed": {
-        "raw": 169,
+        "raw": 176,
         "no_english_article": 14,
-        "fewer_than_min_sitelinks": 91,
-        "passed_filters": 64,
-        "proposed_location_none": 10,
+        "fewer_than_min_sitelinks": 97,
+        "passed_filters": 65,
+        "proposed_location_none": 11,
         "date_order_flagged": 0,
         "in_curated": 64
       },
@@ -609,15 +613,15 @@
       "atrocity": {
         "raw": 560,
         "no_english_article": 276,
-        "fewer_than_min_sitelinks": 204,
-        "passed_filters": 80,
+        "fewer_than_min_sitelinks": 202,
+        "passed_filters": 82,
         "proposed_location_none": 6,
         "date_order_flagged": 0,
         "in_curated": 78
       },
       "treaty": {
-        "raw": 40,
-        "no_english_article": 8,
+        "raw": 41,
+        "no_english_article": 9,
         "fewer_than_min_sitelinks": 9,
         "passed_filters": 23,
         "proposed_location_none": 0,
@@ -625,17 +629,17 @@
         "in_curated": 23
       },
       "protest": {
-        "raw": 185,
+        "raw": 189,
         "no_english_article": 59,
-        "fewer_than_min_sitelinks": 96,
-        "passed_filters": 30,
-        "proposed_location_none": 19,
+        "fewer_than_min_sitelinks": 99,
+        "passed_filters": 31,
+        "proposed_location_none": 20,
         "date_order_flagged": 0,
         "in_curated": 30
       },
       "diplomatic": {
-        "raw": 61,
-        "no_english_article": 22,
+        "raw": 62,
+        "no_english_article": 23,
         "fewer_than_min_sitelinks": 27,
         "passed_filters": 12,
         "proposed_location_none": 4,
@@ -643,10 +647,10 @@
         "in_curated": 12
       },
       "terrorism": {
-        "raw": 794,
-        "no_english_article": 209,
-        "fewer_than_min_sitelinks": 488,
-        "passed_filters": 97,
+        "raw": 801,
+        "no_english_article": 211,
+        "fewer_than_min_sitelinks": 492,
+        "passed_filters": 98,
         "proposed_location_none": 1,
         "date_order_flagged": 1,
         "in_curated": 95
@@ -672,117 +676,117 @@
     },
     "by_decade": {
       "1930s": {
-        "raw": 187,
-        "no_english_article": 137,
-        "fewer_than_min_sitelinks": 40,
+        "raw": 294,
+        "no_english_article": 242,
+        "fewer_than_min_sitelinks": 42,
         "passed_filters": 10,
         "proposed_location_none": 1,
         "date_order_flagged": 0,
         "in_curated": 10
       },
       "1910s": {
-        "raw": 212,
-        "no_english_article": 18,
-        "fewer_than_min_sitelinks": 119,
-        "passed_filters": 75,
-        "proposed_location_none": 11,
+        "raw": 222,
+        "no_english_article": 19,
+        "fewer_than_min_sitelinks": 127,
+        "passed_filters": 76,
+        "proposed_location_none": 12,
         "date_order_flagged": 0,
         "in_curated": 69
       },
       "1940s": {
-        "raw": 240,
-        "no_english_article": 86,
-        "fewer_than_min_sitelinks": 85,
-        "passed_filters": 69,
-        "proposed_location_none": 12,
+        "raw": 315,
+        "no_english_article": 156,
+        "fewer_than_min_sitelinks": 89,
+        "passed_filters": 70,
+        "proposed_location_none": 13,
         "date_order_flagged": 0,
         "in_curated": 54
       },
       "2020s": {
-        "raw": 930,
-        "no_english_article": 397,
-        "fewer_than_min_sitelinks": 367,
-        "passed_filters": 166,
-        "proposed_location_none": 51,
+        "raw": 959,
+        "no_english_article": 416,
+        "fewer_than_min_sitelinks": 374,
+        "passed_filters": 169,
+        "proposed_location_none": 53,
         "date_order_flagged": 0,
         "in_curated": 162
       },
       "2010s": {
-        "raw": 1124,
-        "no_english_article": 216,
-        "fewer_than_min_sitelinks": 713,
-        "passed_filters": 195,
-        "proposed_location_none": 61,
+        "raw": 1239,
+        "no_english_article": 303,
+        "fewer_than_min_sitelinks": 739,
+        "passed_filters": 197,
+        "proposed_location_none": 62,
         "date_order_flagged": 0,
         "in_curated": 190
       },
       "1990s": {
-        "raw": 382,
-        "no_english_article": 189,
-        "fewer_than_min_sitelinks": 161,
+        "raw": 478,
+        "no_english_article": 282,
+        "fewer_than_min_sitelinks": 164,
         "passed_filters": 32,
         "proposed_location_none": 7,
         "date_order_flagged": 0,
         "in_curated": 32
       },
-      "2000s": {
-        "raw": 660,
-        "no_english_article": 139,
-        "fewer_than_min_sitelinks": 432,
-        "passed_filters": 89,
-        "proposed_location_none": 28,
-        "date_order_flagged": 0,
-        "in_curated": 83
-      },
       "1960s": {
-        "raw": 279,
-        "no_english_article": 162,
+        "raw": 462,
+        "no_english_article": 345,
         "fewer_than_min_sitelinks": 93,
         "passed_filters": 24,
         "proposed_location_none": 9,
         "date_order_flagged": 0,
         "in_curated": 23
       },
+      "2000s": {
+        "raw": 739,
+        "no_english_article": 212,
+        "fewer_than_min_sitelinks": 435,
+        "passed_filters": 92,
+        "proposed_location_none": 29,
+        "date_order_flagged": 0,
+        "in_curated": 83
+      },
       "1970s": {
-        "raw": 372,
-        "no_english_article": 190,
-        "fewer_than_min_sitelinks": 135,
-        "passed_filters": 47,
+        "raw": 496,
+        "no_english_article": 308,
+        "fewer_than_min_sitelinks": 139,
+        "passed_filters": 49,
         "proposed_location_none": 8,
         "date_order_flagged": 2,
         "in_curated": 45
       },
       "1980s": {
-        "raw": 369,
-        "no_english_article": 176,
-        "fewer_than_min_sitelinks": 135,
-        "passed_filters": 58,
-        "proposed_location_none": 11,
+        "raw": 430,
+        "no_english_article": 233,
+        "fewer_than_min_sitelinks": 138,
+        "passed_filters": 59,
+        "proposed_location_none": 12,
         "date_order_flagged": 0,
         "in_curated": 54
       },
       "1950s": {
-        "raw": 251,
-        "no_english_article": 170,
-        "fewer_than_min_sitelinks": 64,
+        "raw": 338,
+        "no_english_article": 256,
+        "fewer_than_min_sitelinks": 65,
         "passed_filters": 17,
         "proposed_location_none": 3,
         "date_order_flagged": 0,
         "in_curated": 17
       },
       "1920s": {
-        "raw": 111,
-        "no_english_article": 16,
-        "fewer_than_min_sitelinks": 66,
+        "raw": 187,
+        "no_english_article": 88,
+        "fewer_than_min_sitelinks": 70,
         "passed_filters": 29,
         "proposed_location_none": 2,
         "date_order_flagged": 0,
         "in_curated": 28
       },
       "1900s": {
-        "raw": 31,
+        "raw": 32,
         "no_english_article": 5,
-        "fewer_than_min_sitelinks": 19,
+        "fewer_than_min_sitelinks": 20,
         "passed_filters": 7,
         "proposed_location_none": 0,
         "date_order_flagged": 0,

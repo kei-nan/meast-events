@@ -86,7 +86,8 @@ test("AboutData: the committed funnel fills Coverage (a row per country) and the
   assert.equal(rows.length, Object.keys(c.by_country).length);
   assert.ok(rows.some((r) => r.text.startsWith("Region-wide")), "the regional tag is shown under its label");
   assert.doesNotMatch(v.text, /Loading the (coverage|selection)|(Coverage|Funnel) unavailable/);
-  assert.match(v.text, /Has an English Wikipedia article3,247/, "the funnel's stages, as the file gives them");
+  const english = FUNNEL.stages.find((s) => s.stage === "english_article");
+  assert.ok(v.text.includes(`${english.label}${english.count.toLocaleString("en-US")}`), "the funnel's stages, as the file gives them");
 });
 
 test("AboutData: a failed funnel load says Coverage and the funnel are unavailable; the sentence still reads on", async () => {
