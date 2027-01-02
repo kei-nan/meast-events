@@ -54,3 +54,8 @@ Where another doc already records it in full, the line links there. Changing one
   that changed it was reverted or its account was blocked since. At the next refresh the lead is taken as Wikipedia then has it. Both tests
   are facts in Wikipedia's own records, so the hold never turns on our view of the wording.
   [DATA_POLICY.md, "Holding a changed lead"](DATA_POLICY.md#holding-a-changed-lead).
+- **Duplicates and overlapping events** (2027-01-02). A duplicate is a second record of the same Wikidata item. Events that
+  overlap, such as a battle within a war or an air campaign and a ground invasion in the same war, are all included and
+  shown with their "part of" link. A `possible_duplicate` hint is never a reason to leave an event out, because where one
+  event ends and another begins is Wikipedia's decision. Rule, reasons and cases:
+  [DATA_POLICY.md, "Duplicates and overlapping events"](DATA_POLICY.md#duplicates-and-overlapping-events).
