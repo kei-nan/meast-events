@@ -920,12 +920,43 @@ Wikipedia leads change (for example the Fall of the Assad regime lead moved from
    removed and added sentences. It never merges.
 3. **Before merging**, read that list. Changes in wording and titles are Wikipedia's; the point of reading is to spot vandalism or a lead that was rewritten wholesale.
    For a changed guideline, the question is whether the edit changes what the wording check flags; if so, redo that part of the review.
+   A changed lead whose edit was reverted, or whose account was blocked since, is **held** for one refresh (owner's decision, 2027-01-02;
+   "Holding a changed lead" below).
 4. After merging, the site rebuilds itself, including the search index (Pagefind, built from `data/events.json`), so search uses the new titles and text. The framing review of each changed summary shows "may no longer
    apply" until it is re-reviewed.
 
 To run it by hand instead: `node scripts/refresh-extracts.js --report=refresh-report.md` (dry run, default, writes nothing), then add `--apply` to write the changes
 (leads and titles).
 Add `--proposed` to also refresh `data/events.proposed.json`.
+
+### Holding a changed lead
+
+**Rule.** A changed lead is held for one refresh, and the event keeps its stored `extract`, `extract_retrieved_at`, `wikipedia_revid` and
+`wikipedia_revid_timestamp`, when an edit that changed the lead text between the stored revision and the fetched one meets either condition:
+
+- (a) it was **reverted** by the time the refresh pull request is read (a later edit restores the earlier text, or Wikipedia tags the edit
+  `mw-reverted`), or
+- (b) its account was **blocked** after the edit and before the pull request is read, whatever the block was for.
+
+The held lead is listed in the pull request (a commit on its branch that restores the four fields and drops the event's
+`framing_review_stale` baseline line) and in [data-fixes.md](data-fixes.md), with the edit, the account and the block or revert, all linked.
+At the **next** refresh the lead is taken as Wikipedia then has it, with no second hold for the same edit: an edit that stood for a month
+on the article is the community's text. A new edit there is judged by the same two conditions. Nothing else holds a lead: wording a reviewer
+finds one-sided, a large rewrite or an edit from a new account is Wikipedia's text, and is for the framing re-review.
+
+**Why.**
+
+1. The site shows Wikipedia's text as Wikipedia's community accepts it. A refresh can fetch an edit minutes after it is made, before anyone
+   has looked at it. A reverted edit was rejected, and the block of its account is the community's judgement of the editor, so neither is
+   the text the article settles on.
+2. Both conditions are recorded facts on Wikipedia (the revision history and the block log). So the hold never depends on whether we like the
+   new wording, and it applies the same way to every article and every side.
+3. It costs at most one month of the earlier text, which for a reverted edit is the current text anyway. Holding longer, or holding for
+   our own reasons, would turn the site's text into our choice instead of Wikipedia's.
+
+Checking the two conditions is done by hand when the pull request is read (`prop=revisions` and `list=logevents&letype=block` on the
+English Wikipedia API). First case: the [Nakba](https://en.wikipedia.org/wiki/Nakba) lead in the 2027-01-01 refresh (data-fixes.md,
+"Refresh of 2027-01-01: the Nakba lead held").
 
 ### Titles
 
