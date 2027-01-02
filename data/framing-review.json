@@ -2,7 +2,7 @@
   "about": "Framing review: two review types per Wikipedia summary, shown separately. Overall fairness is the reviewer's judgement of emphasis, balance and omissions; the wording check cites Wikipedia's own neutrality and wording guidelines. Shown next to the summary, never merged into it. Not a fact-check and not a verdict on the events.",
   "reviewer": "Claude (claude-opus-5-5), an AI model made by Anthropic. Not checked line by line by a person.",
   "reviewed_on": "2026-09-30",
-  "updated_on": "2027-01-01",
+  "updated_on": "2027-01-02",
   "rubric_version": 5,
   "method": "docs/framing-review.md",
   "guidelines": {
@@ -762,8 +762,8 @@
       ]
     },
     "syrian-civil-war": {
-      "text_sha1": "350eb8c8163e",
-      "text_retrieved_at": "2026-09-26",
+      "text_sha1": "3f98eaf10140",
+      "text_retrieved_at": "2027-01-01",
       "fairness": {
         "note": "Uses \"Assad regime\" and \"revolutionaries\" as fact and describes Hay'at Tahrir al-Sham without mentioning its al-Qaeda origins.",
         "phrases": [
@@ -2474,8 +2474,8 @@
       "wording": []
     },
     "istanbul-nightclub-shooting": {
-      "text_sha1": "d208e63e9f7f",
-      "text_retrieved_at": "2026-12-31",
+      "text_sha1": "46a9bac35687",
+      "text_retrieved_at": "2027-01-01",
       "fairness": null,
       "wording": [
         {
@@ -3208,9 +3208,21 @@
       "wording": []
     },
     "dersim-massacre": {
-      "text_sha1": "d3e4cf011947",
-      "text_retrieved_at": "2026-12-31",
-      "fairness": null,
+      "text_sha1": "7902b0e94292",
+      "text_retrieved_at": "2027-01-01",
+      "fairness": {
+        "note": "States contested claims as fact in Wikipedia's own voice that the article's body attributes to particular sources, or does not give. It says Atatürk \"personally ordered the massacres\" (the body cites a former general and a remark Celal Bayar \"reportedly\" made) and that the military \"used poison gas against civilians\" (the body gives Nuri Dersimi's claim, the historians Bilmez and Deniz, a participant's account and the documented purchase of gas). The same paragraph as Atatürk's order assigns responsibility to İnönü, Bayar and Çakmak and quotes extermination orders, none of which the body mentions; nor does the body discuss the \"disproportionate violence and illegal means\" of the disarmament campaign. The official account of a rebellion appears only as \"purposefully misrepresented\" and the rebellion as \"alleged\", where the body gives it as the Turkish state's account and its rejection as Bilmez's argument. The genocide classification is attributed to \"several scholars\", but the summary leaves out the views against it that the body gives: Martin van Bruinessen's (ethnocide rather than genocide) and a 2011 Turkish court ruling.",
+        "phrases": [
+          "Mustafa Kemal Atatürk personally ordered the massacres",
+          "The Turkish military used poison gas against civilians",
+          "İsmet İnönü, Celal Bayar and Fevzi Çakmak also bore responsibility for the violence",
+          "Turkish military personnel also received explicit extermination orders",
+          "disproportionate violence and illegal means",
+          "purposefully misrepresented",
+          "an alleged reactionary or feudal rebellion",
+          "Several scholars have classified the massacres and forced deportations as genocide"
+        ]
+      },
       "wording": []
     },
     "treaty-of-saadabad": {
