@@ -4,7 +4,9 @@
 //   node scripts/merge-proposed.js --apply         writes data/events.json
 //   node scripts/merge-proposed.js --skip-duplicate-hints
 //                                                  leave out proposed events that carry a possible_duplicates hint
-//                                                  (by default they are merged with the hint kept as a review note)
+//                                                  (by default they are merged with the hint kept as a review note).
+//                                                  For test runs only: an overlapping event is never left out for being
+//                                                  similar to another (docs/DATA_POLICY.md, "Duplicates and overlapping events")
 //   node scripts/merge-proposed.js --no-add         add no proposed event; only apply the rules below to the curated file
 //   node scripts/merge-proposed.js --only=ID,ID     add only these proposed events (each id must be in the proposed
 //                                                  file and not excluded by review); the rules below still apply

@@ -342,7 +342,7 @@ id is not an event, or there are more than 2,000 (the host's limit). The file is
 without it there is no `_redirects`.
 
 An id may also leave the data on purpose without a new one (`merge-proposed.js --apply`
-removes entries that are not events; a duplicate may be merged away): record it in
+removes entries that are not events; a second record of the same Wikidata item may be merged away, see docs/DATA_POLICY.md, "Duplicates and overlapping events"): record it in
 `data/removed-events.json`, an array of `{"id": "...", "reason": "...", "removed_on":
 "YYYY-MM-DD"}` (its old link then 404s, knowingly). CI checks both on every pull request
 (`node scripts/check-removed-ids.js --base=<the PR's base commit>`, logic in

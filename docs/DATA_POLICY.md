@@ -110,7 +110,7 @@ Without them, a citation gives the article's URL and the retrieval date (`extrac
 
 The labels (English) of **all** the item's `P31` (instance of) statements, in the order Wikidata's entity JSON lists them (deprecated-rank statements
 excluded; a class without an English label shows its QID), followed - only if not already present - by the labels of the event classes discovery matched via
-subclass (`P279*`) below. Nothing is de-duplicated by our preference, re-ordered, or replaced by our own label. For the hand-picked (legacy) events
+subclass (`P279*`) below. No class is dropped, re-ordered or replaced by our own label (this is about classes; for duplicate events see "Duplicates and overlapping events"). For the hand-picked (legacy) events
 the classes come from live Wikidata too (for example Fall of the Assad regime: `regime change`); the old labels such as "political"
 or "war" that the curated file used to carry as if they were Wikidata's are gone. `category_label` is removed. Number of classes per event across the
 594 events (curated + proposed): 1 class 320, 2: 165, 3: 68, 4: 30, 5: 7, 6: 4.
@@ -297,6 +297,47 @@ Iranian strikes on Israel" was out; both redirect into "List of attacks during t
 - The map pin is the event's own Wikidata location only (see "Location quality"), never the larger article's.
 - The five that had been excluded were added on 2026-10-10 (`docs/data-fixes.md` F12); `data/proposed-exclusions.json` no longer lists
   redirect duplicates. As of 2026-10-10, 8 curated events have no article of their own.
+
+### Duplicates and overlapping events
+
+**Rule** (owner's decision, 2027-01-02). The dataset has one event per Wikidata item. Two records are **duplicates** only when they stand for the
+same item. Then one is removed, and its id is recorded in `data/removed-events.json` (see [DEPLOYMENT.md](../DEPLOYMENT.md), "Renamed event ids (redirects)"). Events that **overlap** are
+not duplicates: an event that is part of another, a phase of another, or one that covers some of the same days and places. An event that passes the
+inclusion rule is included even when it overlaps another. Its page shows the overlap (the "part of" line, from Wikidata `P361`), so the overlap is
+never settled by leaving an event out. The `possible_duplicate` review flag (see "Review flags") only asks for a check that the two records are
+different items. It is never a reason to leave an event out.
+
+Why:
+
+- **Where one event ends and another begins is decided upstream, in public.** Whether a campaign, a battle or an attack gets its own article is
+  decided by Wikipedia's editors under their own guidelines. [WP:SPLIT](https://en.wikipedia.org/wiki/Wikipedia:Splitting) covers when an
+  article is split. [WP:CFORK](https://en.wikipedia.org/wiki/Wikipedia:Content_forking) rules out two articles on the same subject. Wikidata
+  then gives each article its own item. This project applies a mechanical, published rule on top of those decisions. A judgement that two
+  articles "overlap too much" would be its only inclusion decision made one event at a time and by us.
+- **Leaving events out would fall on the most contested topics.** The conflicts that get split into many articles are the most written-about
+  ones. On 2027-01-01, 37 curated events were part of the Syrian Civil War, 32 of the Gaza War and 17 of the Iran–Iraq War. Pruning overlaps
+  there would remove entries where a reader is most likely to see a removal as taking a side. It would be an uneven choice that the published
+  rule does not show.
+- **It is what the project has always done.** Every curated event with a `possible_duplicate` hint was merged with its hint kept: 49 on
+  2027-01-01. Almost all of them are different events with similar titles: the April and September 2019 Israeli elections, the January, March and
+  June 2016 Istanbul bombings, the First and Second Battles of El Alamein. The rest are events without an article of their own (above).
+- **A true duplicate cannot last in this data.** `validate-events.js` fails on a Wikidata item used twice. One English article belongs to only
+  one item, so two items that each have an article are two articles, and WP:CFORK does not allow two on the same subject. When Wikipedia
+  merges such articles, one title becomes a redirect, and the event is then one without an article of its own (above): it is included, with a note.
+- **What it costs.** Much-covered conflicts get more events, so the counts per country and per decade lean toward them. This is shown rather than
+  hidden: the About page lists it under "Known biases" ("Much-covered conflicts are split into more events").
+
+How each case is handled:
+
+| Case | What happens |
+|---|---|
+| The same Wikidata item twice | An error (`validate-events.js`, unique QIDs). One record is kept. A removed curated id goes in `data/removed-events.json`. |
+| Two items, one English article (a redirect) | Both are included, with the note above (data fixes F12, owner's rule of 2026-10-10). |
+| Two items, two articles, overlapping (part of, phase of, same period) | Both are included. The `part_of` line and any `possible_duplicate` hint show the link. |
+| A `possible_duplicate` hint on a proposed event | A person checks that the two are different items and merges it with the hint kept. `merge-proposed.js --skip-duplicate-hints` is for test runs, not for deciding what is included. |
+
+The first event decided under this rule was the Israeli bombing of the Gaza Strip (Q124618378), proposed on 2027-01-01 with a hint to the Israeli
+invasion of the Gaza Strip. They are two items with two articles, the air campaign and the ground invasion, and both are part of the Gaza War.
 
 ### What "10 sitelinks" really counts
 
@@ -540,7 +581,7 @@ but are not shown; an event with any date flag still shows only the years in its
 | `title_present_no_end`, `durative_class_no_end` | `review_reasons` | No `date_end` on an event whose title says "–present", or whose Wikidata classes include one that lasts a span of time (`DURATIVE_CLASSES` in `scripts/lib/flags.js`), e.g. Yemeni civil war (2014–present). Also validator warnings. Nothing is changed. |
 | `many_countries` | `review_reasons` | More than 4 countries tagged. All are kept as Wikidata lists them. |
 | `part_of` | `review_reasons` | Wikidata `P361` says the event is part of a larger event. |
-| `possible_duplicate` | `review_reasons` | Hint that another event may be the same (shared QID, same normalised title, or similar title + date within 1 year + nearby). Nothing is dropped automatically. |
+| `possible_duplicate` | `review_reasons` | Hint that another event may be the same (shared QID, same normalised title, or similar title + date within 1 year + nearby). Nothing is dropped automatically, and an overlap is never a reason to leave an event out (see "Duplicates and overlapping events"). |
 | `qid_mismatch` | `review_reasons` | The Wikipedia title resolved to a different Wikidata item than discovery found. |
 | `data_fix Fn` | `review_reasons` | A verified fix from `docs/data-fixes.md` was applied to this event. |
 

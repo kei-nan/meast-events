@@ -417,6 +417,13 @@ export default function AboutData({ section = null, onClose }) {
             <strong>Wikidata is modelled unevenly.</strong> Only events someone has classified, dated and located
             in Wikidata can be found at all.
           </li>
+          <li>
+            <strong>Much-covered conflicts are split into more events.</strong> Wikipedia gives a war that is
+            written about a great deal separate articles for its battles, campaigns and attacks. Each one that
+            passes the rule is its own event, shown with the larger event it is part of, and both are counted. Counts
+            by country and by decade therefore lean toward those conflicts. Overlapping events are not removed:
+            where to split an event is Wikipedia&apos;s decision, not ours.
+          </li>
         </ul>
         <p>
           A missing event says nothing about whether it happened. An earlier, dated analysis is in the{" "}
