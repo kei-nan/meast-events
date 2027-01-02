@@ -663,3 +663,19 @@ put them outside the tracked set; the validator now rejects any event without a 
 - Not changed: no other start; `mossad-assassinations-following-the-munich-massacre` (proposed) already takes its P580 by case (a), though its
   `date_precision` says "decade" (the P585's) where the P580 it took is year-precise (`keptDatePrecision` matches the P585 first when both
   read as 1972-01-01). Not changed here: that precision lookup is a separate question.
+
+## Refresh of 2027-01-01: the Nakba lead held (`nakba`, Q3266633; no data value changed)
+
+- The refresh (#232) fetched [revision 1394355586](https://en.wikipedia.org/w/index.php?oldid=1394355586) of
+  [Nakba](https://en.wikipedia.org/wiki/Nakba), made on 2027-01-01T09:42:55Z by
+  [Masterfighter1989](https://en.wikipedia.org/wiki/Special:Contributions/Masterfighter1989) with no edit summary
+  ([diff](https://en.wikipedia.org/w/index.php?diff=1394355586&oldid=1394232149)). It is the only change to the lead since the stored
+  revision 1381546706 (2026-10-23): the first sentence read "the ethnic cleansing of Palestinian Arabs by Zionists" and now reads "… by
+  Israel and Israeli Zionist groups".
+- The account was [blocked](https://en.wikipedia.org/wiki/Special:Log?type=block&page=User:Masterfighter1989) indefinitely on
+  2027-01-01T23:42:02Z by Rsjaffe, "Arbitration enforcement (Wikipedia:Contentious topics/Infoboxes) repeated violations" (an earlier
+  31-hour block, 2026-12-27, was for a topic-ban violation). Both blocks are for edits elsewhere, not this one; the rule does not ask what a block was for.
+  Checked 2027-01-02: the edit was still the article's current revision.
+- So condition (b) of the rule (docs/DATA_POLICY.md, "Holding a changed lead") holds: the event keeps its stored `extract`,
+  `extract_retrieved_at` (2026-09-26), `wikipedia_revid` 1381546706 and `wikipedia_revid_timestamp`, and its framing review stays current.
+  The 2027-02-01 refresh takes the lead as Wikipedia then has it.

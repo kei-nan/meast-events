@@ -50,3 +50,7 @@ Where another doc already records it in full, the line links there. Changing one
   the existing Worker, give an AI exactly what the pages show, with no database to keep in step, no extra account and no
   second free tier to run out. Vector search (as in the lab) also orders results by closeness to the question, which the
   decision above rules out. The site's search already moved off Redis Cloud to Pagefind in the browser in October 2026 (#26, [DEPLOYMENT.md](../DEPLOYMENT.md)).
+- **Holding a changed lead** (2027-01-02). In a refresh, a changed lead is held for one month, with the stored text kept, when the edit
+  that changed it was reverted or its account was blocked since. At the next refresh the lead is taken as Wikipedia then has it. Both tests
+  are facts in Wikipedia's own records, so the hold never turns on our view of the wording.
+  [DATA_POLICY.md, "Holding a changed lead"](DATA_POLICY.md#holding-a-changed-lead).

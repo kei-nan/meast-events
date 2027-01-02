@@ -176,7 +176,6 @@
     ["data/events.proposed.json","tantura-massacre","lead_start_day_differs"],
     ["data/framing-review.json","dersim-massacre","framing_review_stale"],
     ["data/framing-review.json","istanbul-nightclub-shooting","framing_review_stale"],
-    ["data/framing-review.json","nakba","framing_review_stale"],
     ["data/framing-review.json","syrian-civil-war","framing_review_stale"]
   ]
 }
